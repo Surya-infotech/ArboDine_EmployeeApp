@@ -589,7 +589,7 @@ const StockCountScanScreen = () => {
         <LinearGradient
           colors={
             isHighlighted || isCounted
-              ? [theme.colors.accent, '#059669']
+              ? [theme.colors.accent, '#1D4268']
               : [theme.colors.gradientStart, theme.colors.gradientEnd]
           }
           start={{ x: 0, y: 0 }}
@@ -620,7 +620,7 @@ const StockCountScanScreen = () => {
                 size={22}
                 color={
                   isCounted
-                    ? '#16A34A'
+                    ? '#102A43'
                     : isSkipped
                       ? '#64748B'
                       : theme.colors.primary
@@ -694,7 +694,7 @@ const StockCountScanScreen = () => {
             <View style={styles.packChipRow}>
               {item.barcodes.map((b, idx) => (
                 <View key={b.code || `${item.ingredientid}-pack-${idx}`} style={styles.packChip}>
-                  <MaterialIcons name="layers" size={12} color="#059669" />
+                  <MaterialIcons name="layers" size={12} color="#1D4268" />
                   <Text style={styles.packChipText} numberOfLines={1}>
                     {b.label || b.unitSymbol || b.code} ({b.conversionFactor || 1}x)
                   </Text>
@@ -739,7 +739,7 @@ const StockCountScanScreen = () => {
                   });
                 }}
               >
-                <MaterialIcons name="add" size={15} color="#059669" />
+                <MaterialIcons name="add" size={15} color="#1D4268" />
                 <Text style={styles.quickPlusBtnText}>1 {item.baseunit}</Text>
               </TouchableOpacity>
             )}
@@ -1216,7 +1216,7 @@ const StockCountScanScreen = () => {
               <MaterialIcons
                 name={confirmAction === 'APPROVE' ? 'task-alt' : 'check-circle-outline'}
                 size={40}
-                color={confirmAction === 'APPROVE' ? '#10B981' : theme.colors.accent}
+                color={confirmAction === 'APPROVE' ? '#102A43' : theme.colors.accent}
               />
             </View>
             <Text style={styles.confirmModalTitle}>
@@ -1246,7 +1246,7 @@ const StockCountScanScreen = () => {
                 <LinearGradient
                   colors={
                     confirmAction === 'APPROVE'
-                      ? ['#10B981', '#059669']
+                      ? ['#102A43', '#1D4268']
                       : [theme.colors.gradientPrimaryStart, theme.colors.gradientPrimaryEnd]
                   }
                   start={{ x: 0, y: 0 }}
@@ -1387,7 +1387,7 @@ const styles = StyleSheet.create({
     width: '68%',
     height: 110,
     borderWidth: 2,
-    borderColor: '#4ADE80',
+    borderColor: '#C6A15B',
     borderRadius: 12,
     backgroundColor: 'rgba(74, 222, 128, 0.06)',
   },
@@ -1492,7 +1492,7 @@ const styles = StyleSheet.create({
     borderRadius: 8,
   },
   feedbackOk: {
-    backgroundColor: '#DCFCE7',
+    backgroundColor: '#EEF3F8',
   },
   feedbackErr: {
     backgroundColor: '#FEE2E2',
@@ -1502,7 +1502,7 @@ const styles = StyleSheet.create({
     fontWeight: '600',
   },
   feedbackOkText: {
-    color: '#166534',
+    color: '#0B1E30',
   },
   feedbackErrText: {
     color: '#B91C1C',
@@ -1583,7 +1583,7 @@ const styles = StyleSheet.create({
     marginRight: 12,
   },
   itemIconCounted: {
-    backgroundColor: '#DCFCE7',
+    backgroundColor: '#EEF3F8',
   },
   itemIconSkipped: {
     backgroundColor: '#F1F5F9',
@@ -1658,16 +1658,16 @@ const styles = StyleSheet.create({
     borderRadius: 3,
   },
   countedPill: {
-    backgroundColor: '#DCFCE7',
-    borderColor: '#BBF7D0',
+    backgroundColor: '#EEF3F8',
+    borderColor: '#D8E2EC',
   },
   countedDot: {
-    backgroundColor: '#16A34A',
+    backgroundColor: '#102A43',
   },
   countedPillText: {
     fontSize: 12,
     fontWeight: '700',
-    color: '#15803D',
+    color: '#0B1E30',
   },
   skippedPill: {
     backgroundColor: '#F1F5F9',
@@ -1702,9 +1702,9 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     gap: 4,
-    backgroundColor: '#ECFDF5',
+    backgroundColor: '#F7F5EF',
     borderWidth: 1,
-    borderColor: '#A7F3D0',
+    borderColor: '#DFC48C',
     borderRadius: 20,
     paddingHorizontal: 9,
     paddingVertical: 3,
@@ -1712,7 +1712,7 @@ const styles = StyleSheet.create({
   packChipText: {
     fontSize: 11.5,
     fontWeight: '600',
-    color: '#047857',
+    color: '#0B1E30',
   },
   itemFooterRow: {
     flexDirection: 'row',
@@ -1757,16 +1757,16 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     gap: 3,
     borderWidth: 1,
-    borderColor: '#A7F3D0',
+    borderColor: '#DFC48C',
     borderRadius: 20,
     paddingHorizontal: 11,
     paddingVertical: 5,
-    backgroundColor: '#ECFDF5',
+    backgroundColor: '#F7F5EF',
   },
   quickPlusBtnText: {
     fontSize: 12,
     fontWeight: '700',
-    color: '#047857',
+    color: '#0B1E30',
   },
   emptyListContent: {
     flexGrow: 1,
@@ -1861,7 +1861,7 @@ const styles = StyleSheet.create({
   packBanner: {
     backgroundColor: '#F0FDF4',
     borderWidth: 1,
-    borderColor: '#86EFAC',
+    borderColor: '#DFC48C',
     borderRadius: 10,
     padding: 12,
     marginBottom: 12,
@@ -1870,7 +1870,7 @@ const styles = StyleSheet.create({
   packBannerTitle: {
     fontSize: 13.5,
     fontWeight: '700',
-    color: '#166534',
+    color: '#0B1E30',
   },
   quickTapRow: {
     flexDirection: 'row',
@@ -1911,7 +1911,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#F8FAFC',
   },
   unitChipActive: {
-    backgroundColor: '#DCFCE7',
+    backgroundColor: '#EEF3F8',
     borderColor: theme.colors.accent,
   },
   unitChipText: {
@@ -2066,7 +2066,7 @@ const styles = StyleSheet.create({
     width: 80,
     height: 80,
     borderRadius: 40,
-    backgroundColor: '#ECFDF5',
+    backgroundColor: '#F7F5EF',
     alignItems: 'center',
     justifyContent: 'center',
     marginBottom: 20,

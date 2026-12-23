@@ -15,9 +15,9 @@ const DynamicChartContainer = ({
   // Chart props
   height = 180,
   width = 300,
-  color = '#2E7D32',
-  startFillColor = '#2E7D32',
-  endFillColor = '#E8F5E9',
+  color = '#102A43',
+  startFillColor = '#102A43',
+  endFillColor = '#F7F5EF',
   startOpacity = 0.9,
   endOpacity = 0.2,
   initialSpacing = 14,
@@ -35,14 +35,14 @@ const DynamicChartContainer = ({
   yAxisColor = 'transparent',
   xAxisColor = 'transparent',
   gradientColor = '#4ECDC4',
-  rulesColor = '#E8F5E9',
-  yAxisTextStyle = { color: '#2E7D32', fontSize: 10, fontWeight: 'bold' },
-  xAxisLabelTextStyle = { color: '#2E7D32', fontSize: 10, fontWeight: 'bold' },
+  rulesColor = '#F7F5EF',
+  yAxisTextStyle = { color: '#102A43', fontSize: 10, fontWeight: 'bold' },
+  xAxisLabelTextStyle = { color: '#102A43', fontSize: 10, fontWeight: 'bold' },
   textFontSize = 10,
-  textColor = '#2E7D32',
+  textColor = '#102A43',
   hideDataPoints = true,
   showDataPointLabel = false,
-  dataPointsColor = '#2E7D32',
+  dataPointsColor = '#102A43',
   dataPointsRadius = 7,
   dataPointsWidth = 4,
   rotateLabel = false,
@@ -55,8 +55,8 @@ const DynamicChartContainer = ({
   yAxisLabelPrefix = '',
   formatYLabel = (value) => Math.round(value).toString(),
   showValuesAsTopLabel = true,
-  topLabelTextStyle = { color: '#2E7D32', fontSize: 10 },
-  dataPointLabelTextStyle = { color: '#2E7D32', fontSize: 9 },
+  topLabelTextStyle = { color: '#102A43', fontSize: 10 },
+  dataPointLabelTextStyle = { color: '#102A43', fontSize: 9 },
   dataPointLabelWidth = 30,
   dataPointLabelShiftY = -20,
   dataPointLabelShiftX = 0,
@@ -109,13 +109,13 @@ const DynamicChartContainer = ({
             iconStyle={[styles.iconStyle, iconStyle]}
             containerStyle={[styles.dropdownListContainer, dropdownListContainerStyle]}
             itemTextStyle={[styles.itemTextStyle, itemTextStyle]}
-            activeColor="#E8F5E9"
+            activeColor="#F7F5EF"
             itemContainerStyle={[styles.itemContainerStyle, itemContainerStyle]}
             renderRightIcon={() => (
               <Icon
                 name={isDropdownOpen ? "keyboard-arrow-up" : "keyboard-arrow-down"}
                 size={20}
-                color="#2E7D32"
+                color="#102A43"
               />
             )}
             onFocus={() => setIsDropdownOpen(true)}
@@ -198,7 +198,7 @@ const styles = StyleSheet.create({
   chartTitle: {
     fontSize: 18,
     fontWeight: 'bold',
-    color: '#2E7D32',
+    color: '#102A43',
     textAlign: 'left',
   },
   chartHeader: {
@@ -241,13 +241,13 @@ const styles = StyleSheet.create({
   },
   selectedTextStyle: {
     fontSize: 14,
-    color: '#2E7D32',
+    color: '#102A43',
     fontWeight: '500',
   },
   iconStyle: {
     width: 20,
     height: 20,
-    tintColor: '#2E7D32',
+    tintColor: '#102A43',
   },
   dropdownListContainer: {
     backgroundColor: 'white',
@@ -261,7 +261,7 @@ const styles = StyleSheet.create({
   },
   itemTextStyle: {
     fontSize: 14,
-    color: '#2E7D32',
+    color: '#102A43',
     paddingVertical: 8,
   },
   itemContainerStyle: {
@@ -275,7 +275,7 @@ const styles = StyleSheet.create({
   },
   renderItemText: {
     fontSize: 14,
-    color: '#2E7D32',
+    color: '#102A43',
     fontWeight: '500',
   },
 });

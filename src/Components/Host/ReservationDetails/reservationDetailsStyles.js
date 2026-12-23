@@ -45,7 +45,7 @@ const styles = StyleSheet.create({
         fontWeight: "700",
     },
     depActionBtnCollect: {
-        backgroundColor: "#16A34A",
+        backgroundColor: "#102A43",
     },
     depActionBtnPayLink: {
         backgroundColor: "#0284C7",

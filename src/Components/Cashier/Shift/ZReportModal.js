@@ -282,7 +282,7 @@ const styles = StyleSheet.create({
         alignItems: 'center',
     },
     zReportIconCircle: {
-        backgroundColor: '#10B981',
+        backgroundColor: '#102A43',
     },
     refundText: {
         color: '#EF4444',
@@ -422,7 +422,7 @@ const styles = StyleSheet.create({
         alignItems: 'center',
     },
     discBalanced: {
-        backgroundColor: '#DCFCE7',
+        backgroundColor: '#EEF3F8',
     },
     discSurplus: {
         backgroundColor: '#DBEAFE',

@@ -349,7 +349,7 @@ const styles = StyleSheet.create({
         borderRadius: 20,
     },
     badgeBalanced: {
-        backgroundColor: '#DCFCE7',
+        backgroundColor: '#EEF3F8',
     },
     badgeSurplus: {
         backgroundColor: '#DBEAFE',
@@ -362,7 +362,7 @@ const styles = StyleSheet.create({
         fontWeight: '700',
     },
     textBalanced: {
-        color: '#166534',
+        color: '#0B1E30',
     },
     textSurplus: {
         color: '#1E40AF',

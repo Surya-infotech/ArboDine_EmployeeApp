@@ -6,7 +6,7 @@ const SEGMENT_STYLES = {
   VIP: { bg: '#FEF3C7', text: '#92400E' },
   Frequent: { bg: '#DBEAFE', text: '#1D4ED8' },
   Dormant: { bg: '#FEE2E2', text: '#B91C1C' },
-  New: { bg: '#DCFCE7', text: '#15803D' },
+  New: { bg: '#EEF3F8', text: '#0B1E30' },
 };
 
 const GuestInsightStrip = ({
@@ -66,7 +66,7 @@ const GuestInsightStrip = ({
 
         {showRewards && Number(guestSummary.walletBalance) > 0 && (
           <View style={[styles.pointsPill, styles.walletPill]}>
-            <MaterialIcons name="account-balance-wallet" size={12} color="#047857" />
+            <MaterialIcons name="account-balance-wallet" size={12} color="#0B1E30" />
             <Text style={[styles.pointsText, styles.walletText]}>
               {typeof formatPrice === 'function'
                 ? formatPrice(guestSummary.walletBalance)
@@ -175,11 +175,11 @@ const styles = StyleSheet.create({
     color: '#B45309',
   },
   walletPill: {
-    backgroundColor: '#ECFDF5',
-    borderColor: '#A7F3D0',
+    backgroundColor: '#F7F5EF',
+    borderColor: '#DFC48C',
   },
   walletText: {
-    color: '#047857',
+    color: '#0B1E30',
   },
   metricsRow: {
     flexDirection: 'row',

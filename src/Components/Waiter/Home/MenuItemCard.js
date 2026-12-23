@@ -235,7 +235,7 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
     },
     priceBadge: {
-        backgroundColor: '#e8f5e9',
+        backgroundColor: '#F7F5EF',
         paddingHorizontal: theme.spacing.sm + 2,
         paddingVertical: theme.spacing.xs,
         borderRadius: theme.borderRadius.md,
@@ -322,7 +322,7 @@ const styles = StyleSheet.create({
         elevation: 5,
     },
     vegBadge: {
-        borderColor: '#2E7D32',
+        borderColor: '#102A43',
     },
     nonVegBadge: {
         borderColor: '#C62828',
@@ -333,7 +333,7 @@ const styles = StyleSheet.create({
         borderRadius: 5,
     },
     vegDot: {
-        backgroundColor: '#2E7D32',
+        backgroundColor: '#102A43',
     },
     nonVegDot: {
         backgroundColor: '#C62828',

@@ -322,7 +322,7 @@ const Cheflist = () => {
                             </Text>
                             {item.isAiRecommended && (
                                 <View style={styles.aiRecommendedPill}>
-                                    <MaterialIcons name="auto-awesome" size={11} color="#15803D" />
+                                    <MaterialIcons name="auto-awesome" size={11} color="#0B1E30" />
                                     <Text style={styles.aiRecommendedText}>{getTranslation("leastbusy")}</Text>
                                 </View>
                             )}
@@ -360,7 +360,7 @@ const Cheflist = () => {
 
                 {displayInfo && (
                     <LinearGradient
-                        colors={['#E8F5E9', '#C8E6C9']}
+                        colors={['#F7F5EF', '#E6DEC8']}
                         style={styles.assignmentDetailsContainer}
                     >
                         <Text style={styles.assignmentDetailsText}>{getTranslation("assigning")} {displayInfo}</Text>
@@ -539,9 +539,9 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         alignItems: 'center',
         gap: 3,
-        backgroundColor: '#DCFCE7',
+        backgroundColor: '#EEF3F8',
         borderWidth: 1,
-        borderColor: '#86EFAC',
+        borderColor: '#DFC48C',
         borderRadius: 999,
         paddingHorizontal: 7,
         paddingVertical: 2,
@@ -550,7 +550,7 @@ const styles = StyleSheet.create({
     aiRecommendedText: {
         fontSize: 10.5,
         fontWeight: '700',
-        color: '#15803D',
+        color: '#0B1E30',
     },
     employeeDetail: {
         fontSize: 13,
@@ -630,7 +630,7 @@ const styles = StyleSheet.create({
     assignmentDetailsText: {
         fontSize: 16,
         fontWeight: '500',
-        color: '#2e7d32',
+        color: '#102A43',
         textAlign: 'center',
     },
 });

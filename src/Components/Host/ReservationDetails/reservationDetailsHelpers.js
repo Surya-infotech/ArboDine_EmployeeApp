@@ -6,7 +6,7 @@ export const getStatusColor = (status) => {
         case "pendingpayment":
             return { bg: "#FEF3C7", text: "#B45309", icon: "payments" };
         case "confirmed":
-            return { bg: "#D1FAE5", text: "#059669", icon: "check-circle" };
+            return { bg: "#D1FAE5", text: "#1D4268", icon: "check-circle" };
         case "rejected":
             return { bg: "#FEE2E2", text: "#DC2626", icon: "cancel" };
         case "cancelled":

@@ -569,7 +569,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#fff',
   },
   vegBadge: {
-    borderColor: '#2E7D32',
+    borderColor: '#102A43',
   },
   nonVegBadge: {
     borderColor: '#C62828',
@@ -580,7 +580,7 @@ const styles = StyleSheet.create({
     borderRadius: 4,
   },
   vegDot: {
-    backgroundColor: '#2E7D32',
+    backgroundColor: '#102A43',
   },
   nonVegDot: {
     backgroundColor: '#C62828',

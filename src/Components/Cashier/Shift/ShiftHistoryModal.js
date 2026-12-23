@@ -199,7 +199,7 @@ const ShiftHistoryModal = ({ visible, onClose, onViewZReport }) => {
                                                             {
                                                                 color:
                                                                     disc === 0
-                                                                        ? '#15803D'
+                                                                        ? '#0B1E30'
                                                                         : disc > 0
                                                                             ? '#1D4ED8'
                                                                             : '#DC2626',
@@ -361,7 +361,7 @@ const styles = StyleSheet.create({
         borderRadius: 12,
     },
     statusOpen: {
-        backgroundColor: '#DCFCE7',
+        backgroundColor: '#EEF3F8',
     },
     statusClosed: {
         backgroundColor: '#F3F4F6',
@@ -371,7 +371,7 @@ const styles = StyleSheet.create({
         fontWeight: '700',
     },
     textOpen: {
-        color: '#15803D',
+        color: '#0B1E30',
     },
     textClosed: {
         color: '#6B7280',

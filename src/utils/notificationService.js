@@ -501,8 +501,8 @@ export const getCategoryInfo = (type) => {
             };
         case 'table':
             return {
-                color: '#059669',
-                bgColor: '#ECFDF5',
+                color: '#1D4268',
+                bgColor: '#F7F5EF',
                 labelKey: 'table',
                 icon: 'table-restaurant',
             };

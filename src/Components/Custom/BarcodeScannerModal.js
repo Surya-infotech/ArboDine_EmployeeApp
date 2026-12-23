@@ -394,7 +394,7 @@ const styles = StyleSheet.create({
     height: 150,
     borderRadius: 16,
     borderWidth: 2,
-    borderColor: '#4ADE80',
+    borderColor: '#C6A15B',
     backgroundColor: 'rgba(255,255,255,0.04)',
   },
   reticleHint: {
@@ -444,7 +444,7 @@ const styles = StyleSheet.create({
     width: 82,
     height: 82,
     borderRadius: 41,
-    backgroundColor: 'rgba(138, 177, 125, 0.2)',
+    backgroundColor: 'rgba(16, 42, 67, 0.2)',
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 16,

@@ -75,9 +75,9 @@ const getAttendanceBadge = (status) => {
       };
     case "clocked_in":
       return {
-        bg: "#E8F5E9",
-        text: "#2E7D32",
-        border: "#C8E6C9",
+        bg: "#F7F5EF",
+        text: "#102A43",
+        border: "#E6DEC8",
         labelKey: "statusclockedin",
       };
     case "clocked_out":
@@ -870,9 +870,9 @@ const styles = StyleSheet.create({
     paddingHorizontal: 14,
     paddingVertical: 10,
     borderRadius: 12,
-    backgroundColor: "#ECFDF5",
+    backgroundColor: "#F7F5EF",
     borderWidth: 1,
-    borderColor: "#A7F3D0",
+    borderColor: "#DFC48C",
   },
   scheduledShiftTitle: {
     fontSize: 12,

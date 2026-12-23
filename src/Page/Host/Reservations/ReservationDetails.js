@@ -665,7 +665,7 @@ const ReservationDetails = () => {
                         </View>
                         <View style={[styles.detailRow, styles.detailRowPaired]}>
                             <LinearGradient colors={["#10B98120", "#10B98110"]} style={styles.detailIconContainer}>
-                                <MaterialIcons name="access-time" size={20} color="#10B981" />
+                                <MaterialIcons name="access-time" size={20} color="#102A43" />
                             </LinearGradient>
                             <View style={styles.flexOne}>
                                 <Text style={styles.detailValue}>{reservation.reservationtime ?? "—"}</Text>
@@ -835,7 +835,7 @@ const ReservationDetails = () => {
                                 disabled={updatingStatus !== null}
                             >
                                 <LinearGradient
-                                    colors={[theme.colors.success || "#059669", "#047857"]}
+                                    colors={[theme.colors.success || "#1D4268", "#0B1E30"]}
                                     start={{ x: 0, y: 0 }}
                                     end={{ x: 1, y: 0 }}
                                     style={styles.confirmButtonGradient}

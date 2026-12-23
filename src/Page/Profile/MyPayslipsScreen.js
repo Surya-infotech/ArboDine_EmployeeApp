@@ -44,7 +44,7 @@ const formatHoursAndMinutes = (hours = 0) => {
 
 const getStatusBadgeStyle = (status) => {
   if (status === "paid") {
-    return { bg: "#E8F5E9", text: "#2E7D32", border: "#C8E6C9", dot: "#2E7D32" };
+    return { bg: "#F7F5EF", text: "#102A43", border: "#E6DEC8", dot: "#102A43" };
   }
   return { bg: "#DBEAFE", text: "#1D4ED8", border: "#BFDBFE", dot: "#1D4ED8" };
 };

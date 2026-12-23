@@ -597,7 +597,7 @@ const styles = StyleSheet.create({
     flexShrink: 1,
   },
   confirmButton: {
-    backgroundColor: '#10B981',
+    backgroundColor: '#102A43',
     paddingVertical: 16,
     paddingHorizontal: 20,
     borderRadius: 12,
@@ -605,7 +605,7 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
     marginTop: 20,
-    shadowColor: '#10B981',
+    shadowColor: '#102A43',
     shadowOffset: { width: 0, height: 4 },
     shadowOpacity: 0.3,
     shadowRadius: 8,

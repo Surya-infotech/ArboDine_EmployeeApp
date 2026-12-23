@@ -122,7 +122,7 @@ const MembershipSection = ({
         : getTranslation('planorderdiscount');
     const hasBreakdown = orderDiscApplied > 0 || redeemed.length > 0;
     const iconName = PLAN_ICON_NAMES[m.icon || 'crown'] || 'workspace-premium';
-    const accentColor = m.badgeColor || '#028802';
+    const accentColor = m.badgeColor || '#102A43';
 
     return (
       <View style={styles.card}>
@@ -172,7 +172,7 @@ const MembershipSection = ({
             {orderDiscApplied > 0 && (
               <View style={styles.breakdownRow}>
                 <View style={styles.breakdownLabelRow}>
-                  <MaterialIcons name="check-circle-outline" size={13} color="#028802" />
+                  <MaterialIcons name="check-circle-outline" size={13} color="#102A43" />
                   <Text style={styles.breakdownLabel}>{planDiscountRowLabel}</Text>
                 </View>
                 <Text style={styles.breakdownAmt}>-{formatPrice(orderDiscApplied)}</Text>
@@ -182,7 +182,7 @@ const MembershipSection = ({
             {redeemed.map((r, idx) => (
               <View key={`red_${r.itemid}_${r.periodKey || idx}`} style={styles.breakdownRow}>
                 <View style={styles.breakdownLabelRow}>
-                  <MaterialIcons name="check-circle-outline" size={13} color="#028802" />
+                  <MaterialIcons name="check-circle-outline" size={13} color="#102A43" />
                   <Text style={styles.breakdownLabel}>
                     {getTranslation('free')} {r.itemname || `${getTranslation('item')} #${r.itemid}`} ×{r.qty}
                   </Text>
@@ -195,7 +195,7 @@ const MembershipSection = ({
 
         {showUnlockHint && (
           <View style={styles.unlockHintBox}>
-            <MaterialIcons name="info-outline" size={14} color="#026B02" />
+            <MaterialIcons name="info-outline" size={14} color="#0B1E30" />
             <Text style={styles.unlockHintText}>
               {getTranslation('addmoretounlockdiscount', {
                 amount: formatPrice(shortfall),
@@ -290,7 +290,7 @@ const styles = StyleSheet.create({
   },
   card: {
     borderWidth: 1,
-    borderColor: '#86EFAC',
+    borderColor: '#DFC48C',
     backgroundColor: '#F0FDF4',
     borderRadius: 14,
     padding: 12,
@@ -312,7 +312,7 @@ const styles = StyleSheet.create({
     width: 34,
     height: 34,
     borderRadius: 10,
-    backgroundColor: '#028802',
+    backgroundColor: '#102A43',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -329,10 +329,10 @@ const styles = StyleSheet.create({
   planTitle: {
     fontSize: 13.5,
     fontWeight: '800',
-    color: '#166534',
+    color: '#0B1E30',
   },
   badgePill: {
-    backgroundColor: '#028802',
+    backgroundColor: '#102A43',
     paddingHorizontal: 6,
     paddingVertical: 1.5,
     borderRadius: 6,
@@ -343,19 +343,19 @@ const styles = StyleSheet.create({
     fontWeight: '700',
   },
   codePill: {
-    backgroundColor: '#DCFCE7',
+    backgroundColor: '#EEF3F8',
     paddingHorizontal: 6,
     paddingVertical: 1.5,
     borderRadius: 6,
   },
   codeText: {
-    color: '#15803D',
+    color: '#0B1E30',
     fontSize: 11,
     fontWeight: '700',
   },
   savedText: {
     fontSize: 12,
-    color: '#15803D',
+    color: '#0B1E30',
     fontWeight: '600',
   },
   removeBtn: {
@@ -377,7 +377,7 @@ const styles = StyleSheet.create({
   breakdownCard: {
     backgroundColor: '#FFFFFF',
     borderWidth: 1,
-    borderColor: '#DCFCE7',
+    borderColor: '#EEF3F8',
     borderRadius: 10,
     paddingHorizontal: 10,
     paddingVertical: 7,
@@ -403,16 +403,16 @@ const styles = StyleSheet.create({
   },
   breakdownAmt: {
     fontSize: 12,
-    color: '#028802',
+    color: '#102A43',
     fontWeight: '700',
   },
   unlockHintBox: {
     flexDirection: 'row',
     alignItems: 'center',
     gap: 6,
-    backgroundColor: '#DCFCE7',
+    backgroundColor: '#EEF3F8',
     borderWidth: 1,
-    borderColor: '#BBF7D0',
+    borderColor: '#D8E2EC',
     borderRadius: 8,
     paddingHorizontal: 9,
     paddingVertical: 6,
@@ -420,7 +420,7 @@ const styles = StyleSheet.create({
   unlockHintText: {
     flex: 1,
     fontSize: 11.5,
-    color: '#026B02',
+    color: '#0B1E30',
     fontWeight: '600',
     lineHeight: 16,
   },

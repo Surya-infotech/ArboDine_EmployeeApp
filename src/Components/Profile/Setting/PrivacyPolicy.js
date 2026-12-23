@@ -52,7 +52,7 @@ const PrivacyPolicyScreen = () => {
                 {/* Header Banner */}
                 <View style={styles.headerCard}>
                     <View style={styles.headerBadge}>
-                        <MaterialIcons name="verified-user" size={15} color="#047857" />
+                        <MaterialIcons name="verified-user" size={15} color="#0B1E30" />
                         <Text style={styles.headerBadgeText}>
                             Employee App Data Protection & Privacy Compliance
                         </Text>
@@ -91,7 +91,7 @@ const PrivacyPolicyScreen = () => {
                 <View style={styles.sectionCard}>
                     <View style={styles.sectionHeader}>
                         <View style={styles.iconBadge}>
-                            <MaterialIcons name="badge" size={20} color="#10B981" />
+                            <MaterialIcons name="badge" size={20} color="#102A43" />
                         </View>
                         <Text style={styles.sectionTitle}>1. Application Scope & Overview</Text>
                     </View>
@@ -149,7 +149,7 @@ const PrivacyPolicyScreen = () => {
                 <View style={styles.sectionCard}>
                     <View style={styles.sectionHeader}>
                         <View style={styles.iconBadge}>
-                            <MaterialIcons name="gavel" size={20} color="#10B981" />
+                            <MaterialIcons name="gavel" size={20} color="#102A43" />
                         </View>
                         <Text style={styles.sectionTitle}>2. Data Protection Roles</Text>
                     </View>
@@ -187,7 +187,7 @@ const PrivacyPolicyScreen = () => {
                 <View style={styles.sectionCard}>
                     <View style={styles.sectionHeader}>
                         <View style={styles.iconBadge}>
-                            <MaterialIcons name="storage" size={20} color="#10B981" />
+                            <MaterialIcons name="storage" size={20} color="#102A43" />
                         </View>
                         <Text style={styles.sectionTitle}>3. Categories of Information We Collect</Text>
                     </View>
@@ -235,7 +235,7 @@ const PrivacyPolicyScreen = () => {
                 <View style={styles.sectionCard}>
                     <View style={styles.sectionHeader}>
                         <View style={styles.iconBadge}>
-                            <MaterialIcons name="security" size={20} color="#10B981" />
+                            <MaterialIcons name="security" size={20} color="#102A43" />
                         </View>
                         <Text style={styles.sectionTitle}>4. Mobile Device Runtime Permissions</Text>
                     </View>
@@ -246,7 +246,7 @@ const PrivacyPolicyScreen = () => {
 
                     <View style={styles.permissionCard}>
                         <View style={styles.permissionHeader}>
-                            <MaterialIcons name="camera-alt" size={22} color="#10B981" />
+                            <MaterialIcons name="camera-alt" size={22} color="#102A43" />
                             <View style={styles.permissionTitleWrap}>
                                 <Text style={styles.permissionTitle}>Camera</Text>
                                 <Text style={styles.permissionTarget}>Table QR Code Scanning &amp; Terminal Pairing</Text>
@@ -297,7 +297,7 @@ const PrivacyPolicyScreen = () => {
                 <View style={styles.sectionCard}>
                     <View style={styles.sectionHeader}>
                         <View style={styles.iconBadge}>
-                            <MaterialIcons name="smartphone" size={20} color="#10B981" />
+                            <MaterialIcons name="smartphone" size={20} color="#102A43" />
                         </View>
                         <Text style={styles.sectionTitle}>5. Passwordless Authentication & AWS SNS OTP</Text>
                     </View>
@@ -347,7 +347,7 @@ const PrivacyPolicyScreen = () => {
                 <View style={styles.sectionCard}>
                     <View style={styles.sectionHeader}>
                         <View style={styles.iconBadge}>
-                            <MaterialIcons name="verified-user" size={20} color="#10B981" />
+                            <MaterialIcons name="verified-user" size={20} color="#102A43" />
                         </View>
                         <Text style={styles.sectionTitle}>6. Purpose of Data Processing & Lawful Bases</Text>
                     </View>
@@ -386,7 +386,7 @@ const PrivacyPolicyScreen = () => {
                 <View style={styles.sectionCard}>
                     <View style={styles.sectionHeader}>
                         <View style={styles.iconBadge}>
-                            <MaterialIcons name="sync" size={20} color="#10B981" />
+                            <MaterialIcons name="sync" size={20} color="#102A43" />
                         </View>
                         <Text style={styles.sectionTitle}>7. Real-Time Order Synchronization & WebSockets</Text>
                     </View>
@@ -413,7 +413,7 @@ const PrivacyPolicyScreen = () => {
                 <View style={styles.sectionCard}>
                     <View style={styles.sectionHeader}>
                         <View style={styles.iconBadge}>
-                            <MaterialIcons name="receipt-long" size={20} color="#10B981" />
+                            <MaterialIcons name="receipt-long" size={20} color="#102A43" />
                         </View>
                         <Text style={styles.sectionTitle}>8. Tax Invoicing & Fiscal Record Keeping</Text>
                     </View>
@@ -437,7 +437,7 @@ const PrivacyPolicyScreen = () => {
                 <View style={styles.sectionCard}>
                     <View style={styles.sectionHeader}>
                         <View style={styles.iconBadge}>
-                            <MaterialIcons name="dns" size={20} color="#10B981" />
+                            <MaterialIcons name="dns" size={20} color="#102A43" />
                         </View>
                         <Text style={styles.sectionTitle}>9. Cloud Infrastructure & Trusted Partners</Text>
                     </View>
@@ -489,7 +489,7 @@ const PrivacyPolicyScreen = () => {
                 <View style={styles.sectionCard}>
                     <View style={styles.sectionHeader}>
                         <View style={styles.iconBadge}>
-                            <MaterialIcons name="lock-outline" size={20} color="#10B981" />
+                            <MaterialIcons name="lock-outline" size={20} color="#102A43" />
                         </View>
                         <Text style={styles.sectionTitle}>10. Security Controls & Data Protection</Text>
                     </View>
@@ -513,7 +513,7 @@ const PrivacyPolicyScreen = () => {
                 <View style={styles.sectionCard}>
                     <View style={styles.sectionHeader}>
                         <View style={styles.iconBadge}>
-                            <MaterialIcons name="delete-outline" size={20} color="#10B981" />
+                            <MaterialIcons name="delete-outline" size={20} color="#102A43" />
                         </View>
                         <Text style={styles.sectionTitle}>11. Data Retention & Account Lifecycle</Text>
                     </View>
@@ -546,7 +546,7 @@ const PrivacyPolicyScreen = () => {
                 <View style={styles.sectionCard}>
                     <View style={styles.sectionHeader}>
                         <View style={styles.iconBadge}>
-                            <MaterialIcons name="gavel" size={20} color="#10B981" />
+                            <MaterialIcons name="gavel" size={20} color="#102A43" />
                         </View>
                         <Text style={styles.sectionTitle}>12. Your Global Privacy Rights</Text>
                     </View>
@@ -610,7 +610,7 @@ const PrivacyPolicyScreen = () => {
                 <View style={styles.sectionCard}>
                     <View style={styles.sectionHeader}>
                         <View style={styles.iconBadge}>
-                            <MaterialIcons name="mail-outline" size={20} color="#10B981" />
+                            <MaterialIcons name="mail-outline" size={20} color="#102A43" />
                         </View>
                         <Text style={styles.sectionTitle}>13. Data Protection Officer & Inquiries</Text>
                     </View>
@@ -637,7 +637,7 @@ const PrivacyPolicyScreen = () => {
 
                     <View style={[styles.contactCard, styles.cardTopSpacer]}>
                         <View style={[styles.contactIconCircle, styles.tagGreenBg]}>
-                            <MaterialIcons name="location-on" size={24} color="#16A34A" />
+                            <MaterialIcons name="location-on" size={24} color="#102A43" />
                         </View>
                         <View style={styles.contactDetails}>
                             <Text style={styles.contactRole}>Headquarters</Text>
@@ -680,23 +680,23 @@ const styles = StyleSheet.create({
         shadowRadius: 12,
         elevation: 3,
         borderTopWidth: 5,
-        borderTopColor: '#10B981',
+        borderTopColor: '#102A43',
     },
     headerBadge: {
         flexDirection: 'row',
         alignItems: 'center',
         alignSelf: 'flex-start',
-        backgroundColor: 'rgba(16, 185, 129, 0.1)',
+        backgroundColor: 'rgba(16, 42, 67, 0.1)',
         paddingVertical: 5,
         paddingHorizontal: 12,
         borderRadius: 999,
         marginBottom: 14,
         borderWidth: 1,
-        borderColor: 'rgba(16, 185, 129, 0.25)',
+        borderColor: 'rgba(16, 42, 67, 0.25)',
         gap: 6,
     },
     headerBadgeText: {
-        color: '#047857',
+        color: '#0B1E30',
         fontSize: 11,
         fontWeight: '700',
         textTransform: 'uppercase',
@@ -710,7 +710,7 @@ const styles = StyleSheet.create({
         letterSpacing: -0.5,
     },
     highlightText: {
-        color: '#10B981',
+        color: '#102A43',
     },
     headerSubtitle: {
         fontSize: 14,
@@ -768,7 +768,7 @@ const styles = StyleSheet.create({
         width: 36,
         height: 36,
         borderRadius: 10,
-        backgroundColor: 'rgba(16, 185, 129, 0.12)',
+        backgroundColor: 'rgba(16, 42, 67, 0.12)',
         justifyContent: 'center',
         alignItems: 'center',
     },
@@ -790,7 +790,7 @@ const styles = StyleSheet.create({
         color: '#1E293B',
     },
     linkText: {
-        color: '#10B981',
+        color: '#102A43',
         fontWeight: '600',
         textDecorationLine: 'underline',
     },
@@ -838,7 +838,7 @@ const styles = StyleSheet.create({
         borderRadius: 12,
         padding: 14,
         borderLeftWidth: 3,
-        borderLeftColor: '#10B981',
+        borderLeftColor: '#102A43',
         borderWidth: 1,
         borderColor: '#E2E8F0',
     },
@@ -872,7 +872,7 @@ const styles = StyleSheet.create({
         width: 6,
         height: 6,
         borderRadius: 3,
-        backgroundColor: '#10B981',
+        backgroundColor: '#102A43',
         marginTop: 7,
     },
     bulletText: {
@@ -934,7 +934,7 @@ const styles = StyleSheet.create({
         width: 32,
         height: 32,
         borderRadius: 16,
-        backgroundColor: '#10B981',
+        backgroundColor: '#102A43',
         justifyContent: 'center',
         alignItems: 'center',
     },
@@ -1025,10 +1025,10 @@ const styles = StyleSheet.create({
         height: 40,
     },
     tagGreenBg: {
-        backgroundColor: '#DCFCE7',
+        backgroundColor: '#EEF3F8',
     },
     tagGreenText: {
-        color: '#15803D',
+        color: '#0B1E30',
     },
     tagBlueBg: {
         backgroundColor: '#E0F2FE',

@@ -492,7 +492,7 @@ const OrderBillDetails = ({ order, displayPaymentStatus, showLoyaltyBalance = tr
                         <View style={[styles.paymentSummaryCard, hasRefund && styles.paymentSummaryCardHasRefund]}>
                             <View style={styles.paymentSummaryHeader}>
                                 <View style={styles.paymentSummaryIconWrap}>
-                                    <MaterialIcons name="payments" size={16} color="#028802" />
+                                    <MaterialIcons name="payments" size={16} color="#102A43" />
                                 </View>
                                 <Text style={styles.paymentSummaryTitle}>
                                     {getTranslation("paymentsummary")}
@@ -503,7 +503,7 @@ const OrderBillDetails = ({ order, displayPaymentStatus, showLoyaltyBalance = tr
                                 {gcPaid > 0 && (
                                     <View style={styles.paymentSummaryRow}>
                                         <View style={styles.paymentSummaryLabelRow}>
-                                            <MaterialIcons name="card-giftcard" size={15} color="#028802" />
+                                            <MaterialIcons name="card-giftcard" size={15} color="#102A43" />
                                             <Text style={styles.paymentSummaryLabel}>{getTranslation("giftcardpaid")}</Text>
                                         </View>
                                         <Text style={styles.paymentSummaryDeductionValue}>
@@ -514,7 +514,7 @@ const OrderBillDetails = ({ order, displayPaymentStatus, showLoyaltyBalance = tr
                                 {walPaid > 0 && (
                                     <View style={styles.paymentSummaryRow}>
                                         <View style={styles.paymentSummaryLabelRow}>
-                                            <MaterialIcons name="account-balance-wallet" size={15} color="#028802" />
+                                            <MaterialIcons name="account-balance-wallet" size={15} color="#102A43" />
                                             <Text style={styles.paymentSummaryLabel}>{getTranslation("walletpaid")}</Text>
                                         </View>
                                         <Text style={styles.paymentSummaryDeductionValue}>
@@ -541,7 +541,7 @@ const OrderBillDetails = ({ order, displayPaymentStatus, showLoyaltyBalance = tr
                                         ]}
                                     >
                                         <View style={styles.paymentSummaryLabelRow}>
-                                            <MaterialIcons name="account-balance-wallet" size={15} color="#15803D" />
+                                            <MaterialIcons name="account-balance-wallet" size={15} color="#0B1E30" />
                                             <Text style={styles.paymentSummaryCashbackText}>
                                                 {getTranslation("cashbackearned")}
                                             </Text>
@@ -587,7 +587,7 @@ const OrderBillDetails = ({ order, displayPaymentStatus, showLoyaltyBalance = tr
                                 <View style={styles.loyaltyRow}>
                                     <View style={styles.loyaltyLabelGroup}>
                                         <View style={[styles.loyaltyIconWrap, styles.loyaltyIconGreen]}>
-                                            <MaterialIcons name="stars" size={16} color="#15803D" />
+                                            <MaterialIcons name="stars" size={16} color="#0B1E30" />
                                         </View>
                                         <Text style={styles.loyaltyEarnedLabel}>
                                             {getTranslation("loyaltypointsearned")}
@@ -732,12 +732,12 @@ const styles = StyleSheet.create({
     },
     discountRowLabel: {
         fontSize: 14,
-        color: "#028802",
+        color: "#102A43",
         fontWeight: "700",
     },
     discountRowValue: {
         fontSize: 14,
-        color: "#028802",
+        color: "#102A43",
         fontWeight: "800",
     },
     membershipBreakdownSubtext: {
@@ -1042,7 +1042,7 @@ const styles = StyleSheet.create({
         backgroundColor: "#FEF3C7",
     },
     loyaltyIconGreen: {
-        backgroundColor: "#DCFCE7",
+        backgroundColor: "#EEF3F8",
     },
     loyaltyLabel: {
         flex: 1,
@@ -1054,7 +1054,7 @@ const styles = StyleSheet.create({
         flex: 1,
         fontSize: theme.fontSizes.sm,
         fontWeight: theme.fontWeights.bold,
-        color: "#166534",
+        color: "#0B1E30",
     },
     loyaltyRedeemedValue: {
         fontSize: theme.fontSizes.sm + 1,
@@ -1062,9 +1062,9 @@ const styles = StyleSheet.create({
         color: "#92400E",
     },
     loyaltyEarnedBadge: {
-        backgroundColor: "#DCFCE7",
+        backgroundColor: "#EEF3F8",
         borderWidth: 1,
-        borderColor: "#86EFAC",
+        borderColor: "#DFC48C",
         borderRadius: 999,
         paddingHorizontal: 10,
         paddingVertical: 3,
@@ -1072,7 +1072,7 @@ const styles = StyleSheet.create({
     loyaltyEarnedBadgeText: {
         fontSize: theme.fontSizes.sm,
         fontWeight: theme.fontWeights.extrabold,
-        color: "#15803D",
+        color: "#0B1E30",
     },
     loyaltyBalanceRow: {
         paddingTop: 8,
@@ -1116,7 +1116,7 @@ const styles = StyleSheet.create({
         width: 28,
         height: 28,
         borderRadius: 8,
-        backgroundColor: "#DCFCE7",
+        backgroundColor: "#EEF3F8",
         justifyContent: "center",
         alignItems: "center",
     },
@@ -1155,7 +1155,7 @@ const styles = StyleSheet.create({
     paymentSummaryDeductionValue: {
         fontSize: 13,
         fontWeight: "700",
-        color: "#028802",
+        color: "#102A43",
     },
     paymentSummaryRemainingLabel: {
         fontSize: 13,
@@ -1171,7 +1171,7 @@ const styles = StyleSheet.create({
     paymentSummaryCashbackText: {
         fontSize: 13,
         fontWeight: "700",
-        color: "#15803D",
+        color: "#0B1E30",
         flexShrink: 1,
     },
 });

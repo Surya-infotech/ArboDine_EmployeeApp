@@ -3,7 +3,7 @@ import Icon from '@expo/vector-icons/Feather';
 import { useTranslation } from '../../../context/translation';
 import theme from '../../../styles/theme';
 
-const SearchBar = ({ search, onSearchChange, placeholder = 'searchorders', showClearButton = true, disabled = false, customStyles = {}, searchIconColor = '#4CAF50', borderColor = '#4CAF50', backgroundColor = '#fff', placeholderTextColor = '#aaa', iconBackgroundColor = '#e8f5e9', clearButtonColor = '#4CAF50' }) => {
+const SearchBar = ({ search, onSearchChange, placeholder = 'searchorders', showClearButton = true, disabled = false, customStyles = {}, searchIconColor = '#4CAF50', borderColor = '#4CAF50', backgroundColor = '#fff', placeholderTextColor = '#aaa', iconBackgroundColor = '#F7F5EF', clearButtonColor = '#4CAF50' }) => {
     const { getTranslation } = useTranslation();
 
     const handleClear = () => {

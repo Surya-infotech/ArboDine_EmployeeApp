@@ -111,10 +111,10 @@ const getTimerTheme = (seconds, kotStatus = "") => {
     case "normal":
     default:
       return {
-        bg: "#ECFDF5",
-        border: "#A7F3D0",
-        text: "#047857",
-        icon: "#059669",
+        bg: "#F7F5EF",
+        border: "#DFC48C",
+        text: "#0B1E30",
+        icon: "#1D4268",
       };
   }
 };
@@ -926,7 +926,7 @@ const Kitchen_HeadChef = () => {
                 {isDeal && bundleItems.length > 0 && (
                   <View style={styles.bundleIncludesSection}>
                     <View style={styles.bundleIncludesHeader}>
-                      <MaterialIcons name="restaurant" size={13} color="#15803D" />
+                      <MaterialIcons name="restaurant" size={13} color="#0B1E30" />
                       <Text style={styles.bundleIncludesHeaderText}>
                         {(getTranslation("includeditems")).toUpperCase()}
                       </Text>
@@ -1039,7 +1039,7 @@ const Kitchen_HeadChef = () => {
           )}
 
           {kot.status === 'Running' && canSetToReadyToServe && (
-            <LinearGradient colors={['#4CAF50', '#388E3C']} style={styles.actionButton} >
+            <LinearGradient colors={['#4CAF50', '#1D4268']} style={styles.actionButton} >
               <TouchableOpacity style={styles.actionButtonInner} onPress={() => handleUpdateKOTStatus(kot.orderId, kot.kotNo, 'Ready to Serve')} >
                 <Text style={styles.buttonText}>{getTranslation("Ready to Serve")}</Text>
               </TouchableOpacity>
@@ -1857,7 +1857,7 @@ const styles = StyleSheet.create({
     marginTop: 8,
     backgroundColor: '#F0FDF4',
     borderWidth: 1,
-    borderColor: '#DCFCE7',
+    borderColor: '#EEF3F8',
     borderRadius: 8,
     padding: 8,
   },
@@ -1870,11 +1870,11 @@ const styles = StyleSheet.create({
   bundleIncludesHeaderText: {
     fontSize: 10.5,
     fontWeight: '700',
-    color: '#15803D',
+    color: '#0B1E30',
     letterSpacing: 0.5,
   },
   bundleCountPill: {
-    backgroundColor: '#DCFCE7',
+    backgroundColor: '#EEF3F8',
     paddingHorizontal: 6,
     paddingVertical: 1,
     borderRadius: 10,
@@ -1883,7 +1883,7 @@ const styles = StyleSheet.create({
   bundleCountPillText: {
     fontSize: 10,
     fontWeight: '700',
-    color: '#16A34A',
+    color: '#102A43',
   },
   bundleItemsFlow: {
     flexDirection: 'column',
@@ -1901,7 +1901,7 @@ const styles = StyleSheet.create({
     borderRadius: 6,
   },
   bundlePillQty: {
-    backgroundColor: '#DCFCE7',
+    backgroundColor: '#EEF3F8',
     paddingHorizontal: 5,
     paddingVertical: 1,
     borderRadius: 4,
@@ -1912,7 +1912,7 @@ const styles = StyleSheet.create({
   bundlePillQtyText: {
     fontSize: 10.5,
     fontWeight: '700',
-    color: '#16A34A',
+    color: '#102A43',
   },
   bundlePillUnlimited: {
     backgroundColor: '#F3E8FF',
@@ -2540,7 +2540,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#FFFFFF',
   },
   dietBadgeVeg: {
-    borderColor: '#2E7D32',
+    borderColor: '#102A43',
   },
   dietBadgeNonVeg: {
     borderColor: '#C62828',
@@ -2551,7 +2551,7 @@ const styles = StyleSheet.create({
     borderRadius: 3,
   },
   dietDotVeg: {
-    backgroundColor: '#2E7D32',
+    backgroundColor: '#102A43',
   },
   dietDotNonVeg: {
     backgroundColor: '#C62828',

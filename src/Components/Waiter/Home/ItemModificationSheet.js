@@ -515,7 +515,7 @@ const styles = StyleSheet.create({
         color: '#7E22CE',
     },
     itemPriceBadgeDrawer: {
-        backgroundColor: '#e8f5e9',
+        backgroundColor: '#F7F5EF',
         paddingHorizontal: theme.spacing.md + 2,
         paddingVertical: theme.spacing.sm,
         borderRadius: theme.borderRadius.lg,
@@ -565,7 +565,7 @@ const styles = StyleSheet.create({
         borderBottomRightRadius: theme.borderRadius.lg,
     },
     selectedAddonItem: {
-        backgroundColor: '#e8f5e9',
+        backgroundColor: '#F7F5EF',
         borderColor: theme.colors.accent,
     },
     addonName: {
@@ -631,7 +631,7 @@ const styles = StyleSheet.create({
         alignSelf: 'flex-start',
     },
     sheetStatusBadge_success: {
-        backgroundColor: '#DCFCE7',
+        backgroundColor: '#EEF3F8',
     },
     sheetStatusBadge_warning: {
         backgroundColor: '#FEF3C7',
@@ -647,7 +647,7 @@ const styles = StyleSheet.create({
         fontWeight: '700',
     },
     sheetStatusBadgeText_success: {
-        color: '#16A34A',
+        color: '#102A43',
     },
     sheetStatusBadgeText_warning: {
         color: '#D97706',

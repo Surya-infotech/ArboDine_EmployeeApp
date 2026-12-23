@@ -46,8 +46,8 @@ const DEMO_ACCOUNTS = [
         nationalNumber: '298761006',
         countryCode: 'AU',
         iconName: 'point-of-sale',
-        badgeBg: '#E8F5E9',
-        badgeColor: '#2E7D32',
+        badgeBg: '#F7F5EF',
+        badgeColor: '#102A43',
     },
     {
         id: 'headchef',
@@ -700,7 +700,7 @@ const SignIn = () => {
                                 <LinearGradient
                                     colors={actionDisabled
                                         ? ['#C4D7BD', '#B5CEAB']
-                                        : [theme.colors.gradientPrimaryStart || '#8AB17D', theme.colors.gradientPrimaryEnd || '#6F9A61']
+                                        : [theme.colors.gradientPrimaryStart || '#102A43', theme.colors.gradientPrimaryEnd || '#0B1E30']
                                     }
                                     start={{ x: 0, y: 0 }}
                                     end={{ x: 1, y: 1 }}

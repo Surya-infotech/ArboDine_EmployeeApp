@@ -203,7 +203,7 @@ const DrawerSummaryModal = ({ visible, onClose, onOpenMovement, onOpenCloseShift
                                                     <View
                                                         style={[
                                                             styles.mDot,
-                                                            { backgroundColor: cm.type === 'CASH_IN' ? '#10B981' : '#EF4444' },
+                                                            { backgroundColor: cm.type === 'CASH_IN' ? '#102A43' : '#EF4444' },
                                                         ]}
                                                     />
                                                     <View style={styles.mInfoWrap}>
@@ -224,7 +224,7 @@ const DrawerSummaryModal = ({ visible, onClose, onOpenMovement, onOpenCloseShift
                                                 <Text
                                                     style={[
                                                         styles.mAmt,
-                                                        { color: cm.type === 'CASH_IN' ? '#10B981' : '#EF4444' },
+                                                        { color: cm.type === 'CASH_IN' ? '#102A43' : '#EF4444' },
                                                     ]}
                                                 >
                                                     {cm.type === 'CASH_IN' ? '+' : '-'}{formatPrice(cm.amount)}
@@ -343,7 +343,7 @@ const styles = StyleSheet.create({
     highlightCard: {
         backgroundColor: '#F0FDF4',
         borderWidth: 1,
-        borderColor: '#BBF7D0',
+        borderColor: '#D8E2EC',
         borderRadius: 12,
         padding: 16,
         alignItems: 'center',
@@ -352,7 +352,7 @@ const styles = StyleSheet.create({
     highlightLabel: {
         fontSize: 12,
         fontWeight: '600',
-        color: '#166534',
+        color: '#0B1E30',
         textTransform: 'uppercase',
         letterSpacing: 0.5,
     },
@@ -360,7 +360,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#3B82F6',
     },
     positiveText: {
-        color: '#10B981',
+        color: '#102A43',
     },
     negativeText: {
         color: '#EF4444',
@@ -381,12 +381,12 @@ const styles = StyleSheet.create({
     highlightValue: {
         fontSize: 28,
         fontWeight: '800',
-        color: '#15803D',
+        color: '#0B1E30',
         marginVertical: 4,
     },
     highlightSub: {
         fontSize: 10,
-        color: '#15803D',
+        color: '#0B1E30',
         textAlign: 'center',
         opacity: 0.8,
     },

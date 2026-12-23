@@ -1001,7 +1001,7 @@ const styles = StyleSheet.create({
     borderBottomRightRadius: theme.borderRadius.lg,
   },
   catCategoryInfoSelected: {
-    backgroundColor: 'rgba(138,177,125,0.08)',
+    backgroundColor: 'rgba(16, 42, 67,0.08)',
   },
   catCategoryName: {
     fontSize: theme.fontSizes.xs + 1,
@@ -1266,7 +1266,7 @@ const styles = StyleSheet.create({
     shadowRadius: 2,
   },
   vegBadge: {
-    borderColor: '#2E7D32',
+    borderColor: '#102A43',
   },
   nonVegBadge: {
     borderColor: '#C62828',
@@ -1277,7 +1277,7 @@ const styles = StyleSheet.create({
     borderRadius: 3.5,
   },
   vegDot: {
-    backgroundColor: '#2E7D32',
+    backgroundColor: '#102A43',
   },
   nonVegDot: {
     backgroundColor: '#C62828',
@@ -1438,7 +1438,7 @@ const styles = StyleSheet.create({
     elevation: 3,
   },
   dealStatus_success: {
-    backgroundColor: '#16A34A',
+    backgroundColor: '#102A43',
   },
   dealStatus_warning: {
     backgroundColor: '#D97706',

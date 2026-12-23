@@ -37,7 +37,7 @@ const styles = StyleSheet.create({
     },
     headerRow: { flexDirection: 'row', alignItems: 'center', gap: 6 },
     title: { fontSize: 14, fontWeight: '700', color: '#0f172a' },
-    ruleText: { fontSize: 12, color: '#15803d', fontWeight: '700' },
+    ruleText: { fontSize: 12, color: '#0B1E30', fontWeight: '700' },
 });
 
 export default CashbackCheckoutCard;

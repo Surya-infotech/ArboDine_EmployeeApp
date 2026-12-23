@@ -284,8 +284,8 @@ const TableSelectionModal = ({
             default:
                 return {
                     label: getTranslation('available'),
-                    color: '#2E7D32',
-                    bg: '#E8F5E9',
+                    color: '#102A43',
+                    bg: '#F7F5EF',
                     border: '#A5D6A7',
                     isClickable: true,
                     icon: 'check-circle',
@@ -339,7 +339,7 @@ const TableSelectionModal = ({
                                     onPress={handleScanPress}
                                 >
                                     <LinearGradient
-                                        colors={[theme.colors.primary, theme.colors.primaryDark || '#6F9A61']}
+                                        colors={[theme.colors.primary, theme.colors.primaryDark || '#0B1E30']}
                                         start={{ x: 0, y: 0 }}
                                         end={{ x: 1, y: 1 }}
                                         style={styles.optionIconContainer}
@@ -631,7 +631,7 @@ const TableSelectionModal = ({
 
                                                 {table.seatedReservation?.deposit?.status === 'paid' && Number(table.seatedReservation.deposit.amount || 0) > 0 && (
                                                     <View style={styles.depositPaidPill}>
-                                                        <MaterialIcons name="payments" size={12} color="#15803D" />
+                                                        <MaterialIcons name="payments" size={12} color="#0B1E30" />
                                                         <Text style={styles.depositPaidPillText} numberOfLines={1}>
                                                             {getTranslation('depositpaid')} · {table.seatedReservation.deposit.currencySymbol || ''}{Number(table.seatedReservation.deposit.amount).toFixed(2)}
                                                         </Text>
@@ -757,7 +757,7 @@ const styles = StyleSheet.create({
         marginBottom: 3,
     },
     fastBadge: {
-        backgroundColor: '#E8F5E9',
+        backgroundColor: '#F7F5EF',
         paddingHorizontal: 6,
         paddingVertical: 2,
         borderRadius: 6,
@@ -765,7 +765,7 @@ const styles = StyleSheet.create({
     fastBadgeText: {
         fontSize: 10,
         fontWeight: '700',
-        color: '#2E7D32',
+        color: '#102A43',
     },
     optionDescription: {
         fontSize: 13,
@@ -1029,14 +1029,14 @@ const styles = StyleSheet.create({
         paddingHorizontal: 7,
         paddingVertical: 3,
         borderRadius: 6,
-        backgroundColor: '#DCFCE7',
+        backgroundColor: '#EEF3F8',
         borderWidth: 1,
-        borderColor: '#86EFAC',
+        borderColor: '#DFC48C',
     },
     depositPaidPillText: {
         fontSize: 10,
         fontWeight: '700',
-        color: '#15803D',
+        color: '#0B1E30',
         flex: 1,
     },
 });

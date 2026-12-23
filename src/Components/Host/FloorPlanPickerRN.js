@@ -43,7 +43,7 @@ const getDefaultTableLayout = (tbl, idx) => {
 };
 
 const SLOT_PALETTE = {
-    available: { bg: '#ECFDF5', border: '#10B981', text: '#065F46' },
+    available: { bg: '#F7F5EF', border: '#102A43', text: '#0B1E30' },
     reserved: { bg: '#FEF2F2', border: '#EF4444', text: '#991B1B' },
     occupied_now: { bg: '#FFFBEB', border: '#F59E0B', text: '#92400E' },
     under_capacity: { bg: '#F1F5F9', border: '#94A3B8', text: '#64748B' },
@@ -51,7 +51,7 @@ const SLOT_PALETTE = {
 };
 
 const LIVE_PALETTE = {
-    available: { bg: '#ECFDF5', border: '#4CAF50', text: '#065F46' },
+    available: { bg: '#F7F5EF', border: '#4CAF50', text: '#0B1E30' },
     occupied: { bg: '#FEF2F2', border: '#E53935', text: '#991B1B' },
     clearing: { bg: '#FFFBEB', border: '#FF9800', text: '#92400E' },
     reserved: { bg: '#EFF6FF', border: '#2196F3', text: '#1E40AF' },
@@ -344,14 +344,14 @@ const FloorPlanPickerRN = ({
             <View style={styles.legendRow}>
                 {mode === 'view' ? (
                     <>
-                        <LegendItem color="#ECFDF5" border="#4CAF50" label={getTranslation('available')} />
+                        <LegendItem color="#F7F5EF" border="#4CAF50" label={getTranslation('available')} />
                         <LegendItem color="#FEF2F2" border="#E53935" label={getTranslation('occupied')} />
                         <LegendItem color="#FFFBEB" border="#FF9800" label={getTranslation('Clearing')} />
                         <LegendItem color="#EFF6FF" border="#2196F3" label={getTranslation('Reserved')} />
                     </>
                 ) : (
                     <>
-                        <LegendItem color="#ECFDF5" border="#10B981" label={getTranslation('available')} />
+                        <LegendItem color="#F7F5EF" border="#102A43" label={getTranslation('available')} />
                         <LegendItem color={theme.colors.primary} border={theme.colors.primary} label={getTranslation('selected')} />
                         <LegendItem color="#FEF2F2" border="#EF4444" label={getTranslation('Reserved')} />
                         <LegendItem color="#FFFBEB" border="#F59E0B" label={getTranslation('occupied')} />

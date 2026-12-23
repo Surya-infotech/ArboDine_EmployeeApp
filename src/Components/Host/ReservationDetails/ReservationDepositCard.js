@@ -22,7 +22,7 @@ const ReservationDepositCard = ({
     const isWaived = dep.required && Number(dep.amount) === 0 && Boolean(dep.refundReason);
     const isPendingPay = dep.status === "pending_payment";
     const labelMap = {
-        paid: { label: getTranslation("paid"), bg: "#DCFCE7", color: "#15803D" },
+        paid: { label: getTranslation("paid"), bg: "#EEF3F8", color: "#0B1E30" },
         applied_to_bill: { label: getTranslation("appliedtobill"), bg: "#CCFBF1", color: "#0F766E" },
         pending_payment: { label: getTranslation("Pending Payment"), bg: "#FEF3C7", color: "#B45309" },
         partially_refunded: { label: getTranslation("partiallyrefunded"), bg: "#E0E7FF", color: "#4338CA" },

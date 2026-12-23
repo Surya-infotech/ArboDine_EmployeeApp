@@ -355,7 +355,7 @@ const styles = StyleSheet.create({
         minHeight: 48,
         paddingVertical: 12,
         borderRadius: 14,
-        backgroundColor: "#028802",
+        backgroundColor: "#102A43",
     },
     shareBtnText: {
         color: "#FFFFFF",
