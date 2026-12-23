@@ -220,7 +220,7 @@ const SignIn = () => {
             const os = Platform.OS === 'ios' ? 'iOS' : 'Android';
             return {
                 device: `${os} Device`,
-                browserdetails: 'ArboDine Employee App v3.1.8',
+                browserdetails: 'ArboDine Employee App v1.0.0',
             };
         }
     };
