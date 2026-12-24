@@ -1487,7 +1487,7 @@ const styles = StyleSheet.create({
     },
     itemBundleBox: {
         marginTop: theme.spacing.sm,
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderWidth: 1,
         borderColor: '#D8E2EC',
         borderRadius: 9,
@@ -1965,7 +1965,7 @@ const styles = StyleSheet.create({
         letterSpacing: 0.5,
     },
     itemServedButton: {
-        backgroundColor: '#4CAF50',
+        backgroundColor: '#102A43',
         marginTop: theme.spacing.base,
         marginHorizontal: theme.spacing.base,
         width: '50%',
@@ -1985,7 +1985,7 @@ const styles = StyleSheet.create({
     closeOrderButton: {
         alignItems: 'center',
         justifyContent: 'center',
-        backgroundColor: 'green',
+        backgroundColor: '#102A43',
         paddingVertical: 10,
         paddingHorizontal: 20,
         borderRadius: 8,
@@ -2002,7 +2002,7 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         alignItems: 'center',
         justifyContent: 'center',
-        backgroundColor: '#0D9488',
+        backgroundColor: '#102A43',
         paddingVertical: 12,
         paddingHorizontal: 20,
         borderRadius: 10,

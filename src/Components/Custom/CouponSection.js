@@ -674,7 +674,7 @@ const styles = StyleSheet.create({
     marginTop: 6,
     fontSize: theme.fontSizes.xs,
     fontWeight: theme.fontWeights.semibold,
-    color: '#0F766E',
+    color: '#0B1E30',
   },
   blockedNoteText: {
     marginTop: 6,
@@ -686,7 +686,7 @@ const styles = StyleSheet.create({
     flexDirection: 'row',
     alignItems: 'center',
     justifyContent: 'space-between',
-    backgroundColor: '#F0FDF4',
+    backgroundColor: '#F7F5EF',
     borderWidth: 1,
     borderColor: '#DFC48C',
     borderRadius: theme.borderRadius.lg,
@@ -877,7 +877,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#EEF3F8',
     borderWidth: 1,
     borderStyle: 'dashed',
-    borderColor: '#22C55E',
+    borderColor: '#102A43',
     borderRadius: 6,
     paddingHorizontal: 8,
     paddingVertical: 3,
@@ -894,7 +894,7 @@ const styles = StyleSheet.create({
     color: theme.colors.primary,
   },
   membersOnlyChip: {
-    backgroundColor: '#CCFBF1',
+    backgroundColor: '#D8E2EC',
     paddingHorizontal: 7,
     paddingVertical: 2,
     borderRadius: 6,
@@ -902,7 +902,7 @@ const styles = StyleSheet.create({
   membersOnlyChipText: {
     fontSize: theme.fontSizes.xs,
     fontWeight: theme.fontWeights.bold,
-    color: '#0F766E',
+    color: '#0B1E30',
   },
   offerApplyBtn: {
     backgroundColor: theme.colors.primary,

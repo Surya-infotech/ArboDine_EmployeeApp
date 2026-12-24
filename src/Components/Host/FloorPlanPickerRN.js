@@ -51,7 +51,7 @@ const SLOT_PALETTE = {
 };
 
 const LIVE_PALETTE = {
-    available: { bg: '#F7F5EF', border: '#4CAF50', text: '#0B1E30' },
+    available: { bg: '#F7F5EF', border: '#102A43', text: '#0B1E30' },
     occupied: { bg: '#FEF2F2', border: '#E53935', text: '#991B1B' },
     clearing: { bg: '#FFFBEB', border: '#FF9800', text: '#92400E' },
     reserved: { bg: '#EFF6FF', border: '#2196F3', text: '#1E40AF' },
@@ -344,7 +344,7 @@ const FloorPlanPickerRN = ({
             <View style={styles.legendRow}>
                 {mode === 'view' ? (
                     <>
-                        <LegendItem color="#F7F5EF" border="#4CAF50" label={getTranslation('available')} />
+                        <LegendItem color="#F7F5EF" border="#102A43" label={getTranslation('available')} />
                         <LegendItem color="#FEF2F2" border="#E53935" label={getTranslation('occupied')} />
                         <LegendItem color="#FFFBEB" border="#FF9800" label={getTranslation('Clearing')} />
                         <LegendItem color="#EFF6FF" border="#2196F3" label={getTranslation('Reserved')} />

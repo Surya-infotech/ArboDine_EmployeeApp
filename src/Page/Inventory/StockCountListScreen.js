@@ -46,7 +46,7 @@ const getTabGradientColors = (tabId) => {
     case 'PENDING_APPROVAL':
       return ['#D97706', '#D97706CC'];
     case 'COMPLETED':
-      return ['#102A43', '#2E7D32CC'];
+      return ['#102A43', '#102A43CC'];
     default:
       return ['#607D8B', '#455A64'];
   }

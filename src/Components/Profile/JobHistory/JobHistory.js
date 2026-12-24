@@ -14,7 +14,7 @@ import { useDateFormat } from '../../../hooks/useDateFormat';
 
 const getStatusBadgeStyle = (isActive) =>
     isActive
-        ? { bg: '#F7F5EF', border: '#A5D6A7', text: '#102A43', dot: '#102A43' }
+        ? { bg: '#F7F5EF', border: '#D8E2EC', text: '#102A43', dot: '#102A43' }
         : { bg: '#FFF3E0', border: '#FFCC80', text: '#E65100', dot: '#F57C00' };
 
 const JobHistory = () => {

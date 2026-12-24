@@ -249,7 +249,7 @@ const Kitchen_HeadChef = () => {
     switch (itemType) {
       case 'Veg': return '#4CAF50';
       case 'Non-Veg': return '#F44336';
-      default: return '#4CAF50';
+      default: return '#102A43';
     }
   };
 
@@ -990,7 +990,7 @@ const Kitchen_HeadChef = () => {
 
                 {item.itemAssignedToEmployeeName && item.itemAssignedToEmployeeName !== 'Unassigned' && (
                   <View style={styles.assignmentInfo}>
-                    <MaterialIcons name="person" size={16} color="#4CAF50" style={styles.assignmentIcon} />
+                    <MaterialIcons name="person" size={16} color="#102A43" style={styles.assignmentIcon} />
                     <Text style={styles.assignmentText}>
                       {getTranslation("Assignedto")}: {item.itemAssignedToEmployeeName}
                     </Text>
@@ -1039,7 +1039,7 @@ const Kitchen_HeadChef = () => {
           )}
 
           {kot.status === 'Running' && canSetToReadyToServe && (
-            <LinearGradient colors={['#4CAF50', '#1D4268']} style={styles.actionButton} >
+            <LinearGradient colors={['#102A43', '#1D4268']} style={styles.actionButton} >
               <TouchableOpacity style={styles.actionButtonInner} onPress={() => handleUpdateKOTStatus(kot.orderId, kot.kotNo, 'Ready to Serve')} >
                 <Text style={styles.buttonText}>{getTranslation("Ready to Serve")}</Text>
               </TouchableOpacity>
@@ -1855,7 +1855,7 @@ const styles = StyleSheet.create({
   },
   bundleIncludesSection: {
     marginTop: 8,
-    backgroundColor: '#F0FDF4',
+    backgroundColor: '#F7F5EF',
     borderWidth: 1,
     borderColor: '#EEF3F8',
     borderRadius: 8,
@@ -2023,7 +2023,7 @@ const styles = StyleSheet.create({
   },
   assignmentText: {
     fontSize: 13,
-    color: '#4CAF50',
+    color: '#102A43',
     fontWeight: '600',
     flex: 1,
   },

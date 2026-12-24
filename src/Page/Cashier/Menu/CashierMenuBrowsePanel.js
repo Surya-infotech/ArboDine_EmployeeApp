@@ -365,7 +365,7 @@ const CashierMenuBrowsePanel = ({
 
     return (
       <LinearGradient
-        colors={['#FFFFFF', '#FBFDF9', '#F5FAF6']}
+        colors={['#FFFFFF', '#F7F5EF', '#F7F5EF']}
         style={styles.rowGradient}
         start={{ x: 0, y: 0 }}
         end={{ x: 1, y: 1 }}
@@ -1200,7 +1200,7 @@ const styles = StyleSheet.create({
     borderRadius: theme.borderRadius.md,
     marginBottom: theme.spacing.xs + 2,
     borderWidth: 1,
-    borderColor: 'rgba(111,154,97,0.16)',
+    borderColor: 'rgba(16, 42, 67,0.16)',
     overflow: 'hidden',
     ...theme.shadows.small,
     shadowOpacity: 0.07,
@@ -1226,7 +1226,7 @@ const styles = StyleSheet.create({
     overflow: 'hidden',
     backgroundColor: theme.colors.backgroundGray,
     borderWidth: StyleSheet.hairlineWidth,
-    // borderColor: 'rgba(111,154,97,0.14)',
+    // borderColor: 'rgba(16, 42, 67,0.14)',
     flexShrink: 0,
   },
   thumbTouchable: {
@@ -1243,7 +1243,7 @@ const styles = StyleSheet.create({
   },
   thumbPlaceholder: {
     ...StyleSheet.absoluteFillObject,
-    backgroundColor: '#F4F9F5',
+    backgroundColor: '#F7F5EF',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -1346,7 +1346,7 @@ const styles = StyleSheet.create({
     overflow: 'hidden',
     marginBottom: theme.spacing.md,
     borderWidth: 1,
-    borderColor: 'rgba(111,154,97,0.22)',
+    borderColor: 'rgba(16, 42, 67,0.22)',
     ...theme.shadows.small,
     elevation: 2,
     shadowColor: '#000',
@@ -1473,7 +1473,7 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   posDealIncludedSummary: {
-    backgroundColor: 'rgba(111,154,97,0.06)',
+    backgroundColor: 'rgba(16, 42, 67,0.06)',
     borderLeftWidth: 3,
     borderLeftColor: theme.colors.primaryDark,
     borderRadius: 4,

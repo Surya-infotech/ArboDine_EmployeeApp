@@ -186,7 +186,7 @@ const SearchScreen = ({ route, navigation }) => {
             <View style={styles.searchContainer}>
                     <View style={styles.searchInputContainer}>
                         <View style={styles.searchIconWrapper}>
-                            <Icon name="search" size={22} color="#4CAF50" />
+                            <Icon name="search" size={22} color="#102A43" />
                         </View>
                         <TextInput
                             style={styles.searchInput}
@@ -213,7 +213,7 @@ const SearchScreen = ({ route, navigation }) => {
                             <MaterialIcons
                                 name="restaurant-menu"
                                 size={20}
-                                color={activeTab === 'menus' ? '#4CAF50' : '#888'}
+                                color={activeTab === 'menus' ? '#102A43' : '#888'}
                             />
                             <Text style={[styles.tabLabel, activeTab === 'menus' && styles.activeTabLabel]}>
                                 {getTranslation("menus")}
@@ -228,7 +228,7 @@ const SearchScreen = ({ route, navigation }) => {
                             <MaterialIcons
                                 name="fastfood"
                                 size={20}
-                                color={activeTab === 'items' ? '#4CAF50' : '#888'}
+                                color={activeTab === 'items' ? '#102A43' : '#888'}
                             />
                             <Text style={[styles.tabLabel, activeTab === 'items' && styles.activeTabLabel]}>
                                 {getTranslation("items")}
@@ -310,10 +310,10 @@ const styles = StyleSheet.create({
         backgroundColor: '#fff',
         borderRadius: 16,
         borderWidth: 2,
-        borderColor: '#4CAF50',
+        borderColor: '#102A43',
         paddingHorizontal: 6,
         paddingVertical: 6,
-        shadowColor: '#4CAF50',
+        shadowColor: '#102A43',
         shadowOffset: {
             width: 0,
             height: 4,
@@ -343,11 +343,11 @@ const styles = StyleSheet.create({
         width: 36,
         height: 36,
         borderRadius: 12,
-        backgroundColor: '#4CAF50',
+        backgroundColor: '#102A43',
         justifyContent: 'center',
         alignItems: 'center',
         marginLeft: 6,
-        shadowColor: '#4CAF50',
+        shadowColor: '#102A43',
         shadowOffset: {
             width: 0,
             height: 3,

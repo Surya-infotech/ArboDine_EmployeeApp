@@ -23,7 +23,7 @@ const ReservationDepositCard = ({
     const isPendingPay = dep.status === "pending_payment";
     const labelMap = {
         paid: { label: getTranslation("paid"), bg: "#EEF3F8", color: "#0B1E30" },
-        applied_to_bill: { label: getTranslation("appliedtobill"), bg: "#CCFBF1", color: "#0F766E" },
+        applied_to_bill: { label: getTranslation("appliedtobill"), bg: "#D8E2EC", color: "#0B1E30" },
         pending_payment: { label: getTranslation("Pending Payment"), bg: "#FEF3C7", color: "#B45309" },
         partially_refunded: { label: getTranslation("partiallyrefunded"), bg: "#E0E7FF", color: "#4338CA" },
         refunded: { label: getTranslation("refunded"), bg: "#E0E7FF", color: "#4338CA" },
@@ -38,7 +38,7 @@ const ReservationDepositCard = ({
         <View style={styles.card}>
             <View style={[styles.cardTitleRow, styles.depositCardTitleRow]}>
                 <View style={styles.depositTitleLeft}>
-                    <MaterialIcons name="payments" size={22} color="#0D9488" />
+                    <MaterialIcons name="payments" size={22} color="#102A43" />
                     <Text style={styles.cardTitle}>{getTranslation("bookingdeposit")}</Text>
                 </View>
                 <View style={[styles.depositBadge, { backgroundColor: badge.bg }]}>

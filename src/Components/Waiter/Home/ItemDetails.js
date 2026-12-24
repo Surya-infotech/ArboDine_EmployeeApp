@@ -312,7 +312,7 @@ const ItemDetails = () => {
                 <View style={styles.contentContainer}>
                     <View style={styles.detailsCard}>
                         <LinearGradient
-                            colors={['#28a745', '#20c997']}
+                            colors={['#102A43', '#C6A15B']}
                             start={{ x: 0, y: 0 }}
                             end={{ x: 1, y: 0 }}
                             style={styles.cardAccentBar}
@@ -355,7 +355,7 @@ const ItemDetails = () => {
                     {itemDetails.addons && itemDetails.addons.length > 0 && (
                         <View style={styles.addonsSection}>
                             <LinearGradient
-                                colors={['#28a745', '#20c997']}
+                                colors={['#102A43', '#C6A15B']}
                                 start={{ x: 0, y: 0 }}
                                 end={{ x: 1, y: 0 }}
                                 style={styles.cardAccentBar}
@@ -400,7 +400,7 @@ const ItemDetails = () => {
                                                 <MaterialIcons
                                                     name={selectedAddons[addonId] ? "check-circle" : "add-circle-outline"}
                                                     size={24}
-                                                    color={selectedAddons[addonId] ? "#28a745" : "#ddd"}
+                                                    color={selectedAddons[addonId] ? "#102A43" : "#ddd"}
                                                 />
                                             </TouchableOpacity>
                                         );
@@ -419,7 +419,7 @@ const ItemDetails = () => {
                     activeOpacity={0.8}
                 >
                     <LinearGradient
-                        colors={['#28a745', '#20883a']}
+                        colors={['#102A43', '#0B1E30']}
                         style={styles.addButtonGradient}
                         start={{ x: 0, y: 0 }}
                         end={{ x: 1, y: 0 }}
@@ -451,7 +451,7 @@ const styles = StyleSheet.create({
         position: 'absolute',
         right: -10,
         top: -8,
-        backgroundColor: 'green',
+        backgroundColor: '#102A43',
         borderRadius: 10,
         width: 18,
         height: 18,
@@ -575,7 +575,7 @@ const styles = StyleSheet.create({
         width: 32,
         height: 32,
         borderRadius: 8,
-        backgroundColor: '#28a745',
+        backgroundColor: '#102A43',
         justifyContent: 'center',
         alignItems: 'center',
     },
@@ -600,7 +600,7 @@ const styles = StyleSheet.create({
         padding: 12,
         borderRadius: 10,
         borderLeftWidth: 3,
-        borderLeftColor: '#28a745',
+        borderLeftColor: '#102A43',
     },
     addonsSection: {
         backgroundColor: '#fff',
@@ -630,10 +630,10 @@ const styles = StyleSheet.create({
         width: 44,
         height: 44,
         borderRadius: 12,
-        backgroundColor: '#28a745',
+        backgroundColor: '#102A43',
         justifyContent: 'center',
         alignItems: 'center',
-        shadowColor: '#28a745',
+        shadowColor: '#102A43',
         shadowOffset: { width: 0, height: 2 },
         shadowOpacity: 0.3,
         shadowRadius: 4,
@@ -672,7 +672,7 @@ const styles = StyleSheet.create({
     },
     selectedAddonItem: {
         backgroundColor: '#F7F5EF',
-        borderColor: '#28a745',
+        borderColor: '#102A43',
     },
     addonTextContainer: {
         flex: 1,
@@ -686,7 +686,7 @@ const styles = StyleSheet.create({
     },
     addonPrice: {
         fontSize: 13,
-        color: '#28a745',
+        color: '#102A43',
         fontWeight: '800',
     },
     bottomButtonWrapper: {
@@ -708,7 +708,7 @@ const styles = StyleSheet.create({
     addButton: {
         borderRadius: 16,
         overflow: 'hidden',
-        shadowColor: '#28a745',
+        shadowColor: '#102A43',
         shadowOffset: { width: 0, height: 4 },
         shadowOpacity: 0.3,
         shadowRadius: 8,

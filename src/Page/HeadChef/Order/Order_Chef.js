@@ -59,7 +59,7 @@ const Order_Chef = () => {
         switch (itemType) {
             case 'Veg': return '#4CAF50';
             case 'Non-Veg': return '#F44336';
-            default: return '#4CAF50';
+            default: return '#102A43';
         }
     };
     const [selectedTab, setSelectedTab] = useState(initialTab || 'All');
@@ -651,7 +651,7 @@ const styles = StyleSheet.create({
     },
     bundleIncludesSection: {
         marginTop: 8,
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderWidth: 1,
         borderColor: '#EEF3F8',
         borderRadius: 8,

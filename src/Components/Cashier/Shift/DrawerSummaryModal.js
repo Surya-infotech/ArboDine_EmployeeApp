@@ -341,7 +341,7 @@ const styles = StyleSheet.create({
         color: '#4B5563',
     },
     highlightCard: {
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderWidth: 1,
         borderColor: '#D8E2EC',
         borderRadius: 12,
@@ -493,7 +493,7 @@ const styles = StyleSheet.create({
         borderRadius: 14,
         borderWidth: 1,
         borderColor: theme.colors.primary,
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
     },
     movementBtnText: {
         fontSize: 12.5,

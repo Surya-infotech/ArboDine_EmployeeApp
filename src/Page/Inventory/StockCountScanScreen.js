@@ -1389,7 +1389,7 @@ const styles = StyleSheet.create({
     borderWidth: 2,
     borderColor: '#C6A15B',
     borderRadius: 12,
-    backgroundColor: 'rgba(74, 222, 128, 0.06)',
+    backgroundColor: 'rgba(198, 161, 91, 0.06)',
   },
   controlsHeader: {
     backgroundColor: '#FFFFFF',
@@ -1560,7 +1560,7 @@ const styles = StyleSheet.create({
   itemCardHighlighted: {
     borderColor: theme.colors.accent,
     borderWidth: 1.5,
-    backgroundColor: '#F0FDF4',
+    backgroundColor: '#F7F5EF',
   },
   itemCardTopAccent: {
     height: 4,
@@ -1859,7 +1859,7 @@ const styles = StyleSheet.create({
     paddingVertical: 12,
   },
   packBanner: {
-    backgroundColor: '#F0FDF4',
+    backgroundColor: '#F7F5EF',
     borderWidth: 1,
     borderColor: '#DFC48C',
     borderRadius: 10,

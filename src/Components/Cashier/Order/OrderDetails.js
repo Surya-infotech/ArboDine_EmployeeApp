@@ -1237,7 +1237,7 @@ const OrderDetail_Cashier = () => {
                                         <MaterialIcons
                                             name="qr-code-2"
                                             size={20}
-                                            color={paymentMethod === PAYMENT_QR ? '#FFFFFF' : '#0D9488'}
+                                            color={paymentMethod === PAYMENT_QR ? '#FFFFFF' : '#102A43'}
                                         />
                                         <Text
                                             style={[
@@ -1701,7 +1701,7 @@ const styles = StyleSheet.create({
     },
     itemBundleBox: {
         marginTop: theme.spacing.sm,
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         borderWidth: 1,
         borderColor: '#D8E2EC',
         borderRadius: 9,
@@ -2150,7 +2150,7 @@ const styles = StyleSheet.create({
     closeOrderButton: {
         alignItems: 'center',
         justifyContent: 'center',
-        backgroundColor: 'green',
+        backgroundColor: '#102A43',
         paddingVertical: 10,
         paddingHorizontal: 20,
         borderRadius: 8,
@@ -2202,7 +2202,7 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         alignItems: 'center',
         justifyContent: 'center',
-        backgroundColor: '#4CAF50',
+        backgroundColor: '#102A43',
         paddingVertical: 12,
         paddingHorizontal: 20,
         borderRadius: 8,
@@ -2333,8 +2333,8 @@ const styles = StyleSheet.create({
         fontWeight: theme.fontWeights.bold,
     },
     payByQrTabSelected: {
-        borderColor: '#0D9488',
-        backgroundColor: '#0D9488',
+        borderColor: '#102A43',
+        backgroundColor: '#102A43',
     },
     payByQrTabTextSelected: {
         color: '#FFFFFF',
@@ -2351,7 +2351,7 @@ const styles = StyleSheet.create({
         ...theme.shadows.medium,
     },
     payByQrConfirmButton: {
-        backgroundColor: '#0D9488',
+        backgroundColor: '#102A43',
     },
     paymentConfirmButtonDisabled: {
         opacity: 0.55,

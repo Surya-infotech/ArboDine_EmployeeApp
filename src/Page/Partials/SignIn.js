@@ -102,7 +102,7 @@ const DEMO_ACCOUNTS = [
         countryCode: 'AE',
         iconName: 'delivery-dining',
         badgeBg: '#E0F2F1',
-        badgeColor: '#00695C',
+        badgeColor: '#0B1E30',
     },
 ];
 
@@ -699,7 +699,7 @@ const SignIn = () => {
                             >
                                 <LinearGradient
                                     colors={actionDisabled
-                                        ? ['#C4D7BD', '#B5CEAB']
+                                        ? ['#D8E2EC', '#D8E2EC']
                                         : [theme.colors.gradientPrimaryStart || '#102A43', theme.colors.gradientPrimaryEnd || '#0B1E30']
                                     }
                                     start={{ x: 0, y: 0 }}
@@ -818,7 +818,7 @@ const SignIn = () => {
 const styles = StyleSheet.create({
     safeArea: {
         flex: 1,
-        backgroundColor: '#FAFCF8',
+        backgroundColor: '#F7F5EF',
     },
     demoOtpIcon: {
         marginRight: 3,
@@ -848,7 +848,7 @@ const styles = StyleSheet.create({
         paddingVertical: 6,
         borderRadius: 20,
         borderWidth: 1,
-        borderColor: '#E6EAE4',
+        borderColor: '#EEF3F8',
         shadowColor: '#000',
         shadowOffset: { width: 0, height: 1 },
         shadowOpacity: 0.05,
@@ -896,7 +896,7 @@ const styles = StyleSheet.create({
     title: {
         fontSize: 26,
         fontWeight: theme.fontWeights.bold,
-        color: '#1F2D1D',
+        color: '#0B1E30',
         textAlign: 'center',
         marginBottom: 6,
         fontFamily: theme.fontFamily.default,
@@ -915,8 +915,8 @@ const styles = StyleSheet.create({
         borderRadius: 22,
         padding: 20,
         borderWidth: 1,
-        borderColor: '#E8EFE6',
-        shadowColor: '#1F2D1D',
+        borderColor: '#EEF3F8',
+        shadowColor: '#0B1E30',
         shadowOffset: { width: 0, height: 6 },
         shadowOpacity: 0.06,
         shadowRadius: 16,
@@ -925,10 +925,10 @@ const styles = StyleSheet.create({
     hintCard: {
         flexDirection: 'row',
         alignItems: 'center',
-        backgroundColor: '#F3F8F1',
+        backgroundColor: '#F7F5EF',
         borderRadius: 12,
         borderWidth: 1,
-        borderColor: '#E2EDE0',
+        borderColor: '#EEF3F8',
         borderLeftWidth: 4,
         borderLeftColor: theme.colors.primaryDark,
         paddingVertical: 10,
@@ -949,13 +949,13 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         alignItems: 'center',
         justifyContent: 'space-between',
-        backgroundColor: '#F3F7F2',
+        backgroundColor: '#F7F5EF',
         borderRadius: 14,
         paddingHorizontal: 14,
         paddingVertical: 10,
         marginBottom: 16,
         borderWidth: 1,
-        borderColor: '#E2ECE0',
+        borderColor: '#EEF3F8',
     },
     phoneSummaryLeft: {
         flexDirection: 'row',
@@ -967,7 +967,7 @@ const styles = StyleSheet.create({
         width: 32,
         height: 32,
         borderRadius: 16,
-        backgroundColor: '#E5EFE2',
+        backgroundColor: '#EEF3F8',
         justifyContent: 'center',
         alignItems: 'center',
         marginRight: 10,
@@ -997,7 +997,7 @@ const styles = StyleSheet.create({
         paddingVertical: 6,
         borderRadius: 8,
         borderWidth: 1,
-        borderColor: '#D4E2D0',
+        borderColor: '#D8E2EC',
     },
     editPhoneText: {
         fontSize: 12,
@@ -1026,9 +1026,9 @@ const styles = StyleSheet.create({
     },
     phoneInputWrapper: {
         borderWidth: 1.5,
-        borderColor: '#DFE7DD',
+        borderColor: '#D8E2EC',
         borderRadius: 14,
-        backgroundColor: '#F8FAF7',
+        backgroundColor: '#F7F5EF',
         overflow: 'hidden',
     },
     phoneInputWrapperFocused: {
@@ -1055,7 +1055,7 @@ const styles = StyleSheet.create({
         paddingHorizontal: 0,
         height: 52,
         borderLeftWidth: 1,
-        borderLeftColor: '#E5EDE2',
+        borderLeftColor: '#EEF3F8',
     },
     countryPickerButton: {
         width: 60,
@@ -1090,8 +1090,8 @@ const styles = StyleSheet.create({
         height: 54,
         borderRadius: 12,
         borderWidth: 1.5,
-        borderColor: '#DFE7DD',
-        backgroundColor: '#F8FAF7',
+        borderColor: '#D8E2EC',
+        backgroundColor: '#F7F5EF',
         justifyContent: 'center',
         alignItems: 'center',
     },
@@ -1209,8 +1209,8 @@ const styles = StyleSheet.create({
         padding: 16,
         marginTop: 18,
         borderWidth: 1,
-        borderColor: '#E8EFE6',
-        shadowColor: '#1F2D1D',
+        borderColor: '#EEF3F8',
+        shadowColor: '#0B1E30',
         shadowOffset: { width: 0, height: 4 },
         shadowOpacity: 0.05,
         shadowRadius: 12,
@@ -1223,7 +1223,7 @@ const styles = StyleSheet.create({
         marginBottom: 14,
         paddingBottom: 10,
         borderBottomWidth: 1,
-        borderBottomColor: '#F0F4EE',
+        borderBottomColor: '#F7F5EF',
     },
     demoHeaderLeft: {
         flexDirection: 'row',
@@ -1235,7 +1235,7 @@ const styles = StyleSheet.create({
         width: 28,
         height: 28,
         borderRadius: 14,
-        backgroundColor: '#EBF4E8',
+        backgroundColor: '#EEF3F8',
         justifyContent: 'center',
         alignItems: 'center',
         marginRight: 8,
@@ -1246,7 +1246,7 @@ const styles = StyleSheet.create({
     demoSectionTitle: {
         fontSize: 14,
         fontWeight: theme.fontWeights.bold,
-        color: '#1F2D1D',
+        color: '#0B1E30',
         fontFamily: theme.fontFamily.default,
         letterSpacing: -0.2,
     },
@@ -1259,12 +1259,12 @@ const styles = StyleSheet.create({
     demoOtpBadge: {
         flexDirection: 'row',
         alignItems: 'center',
-        backgroundColor: '#F3F8F1',
+        backgroundColor: '#F7F5EF',
         paddingHorizontal: 8,
         paddingVertical: 4,
         borderRadius: 12,
         borderWidth: 1,
-        borderColor: '#D8E7D4',
+        borderColor: '#D8E2EC',
     },
     demoOtpBadgeText: {
         fontSize: 11,
@@ -1281,17 +1281,17 @@ const styles = StyleSheet.create({
         width: '48.5%',
         flexDirection: 'row',
         alignItems: 'center',
-        backgroundColor: '#FAFCF8',
+        backgroundColor: '#F7F5EF',
         borderRadius: 12,
         paddingVertical: 10,
         paddingHorizontal: 10,
         marginBottom: 8,
         borderWidth: 1.5,
-        borderColor: '#E6ECE4',
+        borderColor: '#D8E2EC',
     },
     demoRoleButtonSelected: {
         borderColor: theme.colors.primaryDark,
-        backgroundColor: '#F4F9F2',
+        backgroundColor: '#F7F5EF',
         shadowColor: theme.colors.primaryDark,
         shadowOffset: { width: 0, height: 2 },
         shadowOpacity: 0.12,
@@ -1319,7 +1319,7 @@ const styles = StyleSheet.create({
         flex: 1,
         fontSize: 12.5,
         fontWeight: theme.fontWeights.bold,
-        color: '#1F2D1D',
+        color: '#0B1E30',
         fontFamily: theme.fontFamily.default,
     },
     demoRoleTitleSelected: {
@@ -1332,7 +1332,7 @@ const styles = StyleSheet.create({
         marginTop: 4,
         paddingTop: 8,
         borderTopWidth: 1,
-        borderTopColor: '#F5F8F3',
+        borderTopColor: '#F7F5EF',
     },
     demoFootnoteText: {
         fontSize: 11,

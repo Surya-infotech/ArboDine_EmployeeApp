@@ -276,7 +276,7 @@ const styles = StyleSheet.create({
     height: 42,
     paddingHorizontal: 16,
     borderRadius: 10,
-    backgroundColor: '#0d9488',
+    backgroundColor: '#102A43',
     alignItems: 'center',
     justifyContent: 'center',
   },
@@ -291,7 +291,7 @@ const styles = StyleSheet.create({
   card: {
     borderWidth: 1,
     borderColor: '#DFC48C',
-    backgroundColor: '#F0FDF4',
+    backgroundColor: '#F7F5EF',
     borderRadius: 14,
     padding: 12,
     gap: 8,

@@ -20,7 +20,7 @@ const cashierCategoryRailShimmerCountDefault = 9;
 const cashierMenuListShimmerCountDefault = 10;
 const cashierMenuItemListShimmerDefaultCount = 8;
 
-const CATEGORY_RAIL_BG = ['rgba(16, 42, 67,0.08)', '#FAFCFA', '#F4F8F4'];
+const CATEGORY_RAIL_BG = ['rgba(16, 42, 67,0.08)', '#F7F5EF', '#F7F5EF'];
 
 // —— Category rail cells (vertical strip) ——
 export const CashierCategoryRailShimmer = ({
@@ -127,7 +127,7 @@ const pills = StyleSheet.create({
 
 // —— Single item row ——
 const CashierMenuItemRowShimmer = () => (
-  <LinearGradient colors={['#FFFFFF', '#FBFDF9']} style={row.card} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }}>
+  <LinearGradient colors={['#FFFFFF', '#F7F5EF']} style={row.card} start={{ x: 0, y: 0 }} end={{ x: 1, y: 0 }}>
     <View style={row.inner}>
       <ShimmerPlaceholder style={row.thumb} autoRun={true} visible={false} />
       <View style={row.middle}>
@@ -148,7 +148,7 @@ const row = StyleSheet.create({
     borderRadius: theme.borderRadius.md,
     marginBottom: theme.spacing.xs + 2,
     borderWidth: 1,
-    borderColor: 'rgba(111,154,97,0.12)',
+    borderColor: 'rgba(16, 42, 67,0.12)',
     overflow: 'hidden',
     ...theme.shadows.small,
     shadowOpacity: 0.05,

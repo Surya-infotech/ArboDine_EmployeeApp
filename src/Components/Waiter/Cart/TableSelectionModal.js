@@ -255,9 +255,9 @@ const TableSelectionModal = ({
         if (seatedReservation && !hasActiveOrder) {
             return {
                 label: `${getTranslation('seated')} · #${seatedReservation.reservationid}`,
-                color: '#0D9488',
-                bg: '#CCFBF1',
-                border: '#5EEAD4',
+                color: '#102A43',
+                bg: '#D8E2EC',
+                border: '#C6A15B',
                 isClickable: true,
                 icon: 'event-seat',
             };
@@ -286,7 +286,7 @@ const TableSelectionModal = ({
                     label: getTranslation('available'),
                     color: '#102A43',
                     bg: '#F7F5EF',
-                    border: '#A5D6A7',
+                    border: '#D8E2EC',
                     isClickable: true,
                     icon: 'check-circle',
                 };
@@ -699,7 +699,7 @@ const styles = StyleSheet.create({
         width: 64,
         height: 64,
         borderRadius: 32,
-        backgroundColor: '#EEF6EC',
+        backgroundColor: '#EEF3F8',
         justifyContent: 'center',
         alignItems: 'center',
         marginBottom: 12,
@@ -740,7 +740,7 @@ const styles = StyleSheet.create({
         marginRight: 14,
     },
     manualIconContainer: {
-        backgroundColor: '#EEF6EC',
+        backgroundColor: '#EEF3F8',
     },
     optionTextContainer: {
         flex: 1,
@@ -942,7 +942,7 @@ const styles = StyleSheet.create({
         opacity: 0.8,
     },
     tableCardCurrent: {
-        backgroundColor: '#F8FCF7',
+        backgroundColor: '#F7F5EF',
         borderWidth: 2,
     },
     tableCardTopRow: {

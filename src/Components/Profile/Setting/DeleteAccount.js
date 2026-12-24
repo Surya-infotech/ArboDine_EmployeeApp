@@ -382,7 +382,7 @@ const styles = StyleSheet.create({
     phoneInfoContainer: {
         flexDirection: 'row',
         alignItems: 'center',
-        backgroundColor: '#F0FDF4',
+        backgroundColor: '#F7F5EF',
         padding: 14,
         borderRadius: 10,
         borderWidth: 1,

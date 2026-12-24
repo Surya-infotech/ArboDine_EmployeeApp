@@ -138,7 +138,7 @@ const styles = StyleSheet.create({
     marginBottom: theme.spacing.sm,
     padding: theme.spacing.md,
     borderRadius: theme.borderRadius.lg,
-    backgroundColor: '#F0FDF4',
+    backgroundColor: '#F7F5EF',
     borderWidth: 1,
     borderColor: '#D8E2EC',
     ...theme.shadows.small,
