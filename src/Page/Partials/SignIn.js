@@ -210,7 +210,7 @@ const SignIn = () => {
             const appVersion = Constants?.expoConfig?.version;
 
             const deviceName = brand || modelName || rawDeviceName || Platform.OS;
-            const browserdetails = `ArboDine Employee App v${appVersion}`.trim();
+            const browserdetails = `ArboDine Crew: POS & Staff v${appVersion}`.trim();
 
             return {
                 device: deviceName,
@@ -220,7 +220,7 @@ const SignIn = () => {
             const os = Platform.OS === 'ios' ? 'iOS' : 'Android';
             return {
                 device: `${os} Device`,
-                browserdetails: 'ArboDine Employee App v1.0.0',
+                browserdetails: 'ArboDine Crew: POS & Staff v1.0.0',
             };
         }
     };

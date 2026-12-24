@@ -98,7 +98,7 @@ const PrivacyPolicyScreen = () => {
 
                     <Text style={styles.paragraph}>
                         This Privacy Policy governs the collection, processing, storage, and protection of data within the{' '}
-                        <Text style={styles.boldText}>ArboDine Employee App</Text> (&ldquo;EmployeeApp&rdquo;) operated by ArboDine Technologies (&ldquo;ArboDine&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) and accessible at{' '}
+                        <Text style={styles.boldText}>ArboDine Crew: POS &amp; Staff</Text> (&ldquo;EmployeeApp&rdquo;) operated by ArboDine Technologies (&ldquo;ArboDine&rdquo;, &ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) and accessible at{' '}
                         <Text style={styles.linkText} onPress={handleWebsitePress}>https://savoryops.com</Text>.
                     </Text>
 

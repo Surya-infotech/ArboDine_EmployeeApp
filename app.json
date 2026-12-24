@@ -11,9 +11,12 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
+      "displayName": "ArboDine Crew: POS & Staff",
       "supportsTablet": true
     },
     "android": {
+      "displayName": "ArboDine Crew: POS & Staff",
+      "label": "ArboDine Crew: POS & Staff",
       "package": "com.savoryops.employeeapp",
       "googleServicesFile": "./google-services.json",
       "permissions": [

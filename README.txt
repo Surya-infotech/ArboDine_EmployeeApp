@@ -1,7 +1,7 @@
-SavoryOps Crew: POS & Staff
-========================
+ArboDine Crew: POS & Staff
+==========================
 
-React Native employee app built with Expo. It connects to the SavoryOps backend for
+React Native employee app built with Expo. It connects to the ArboDine backend for
 staff workflows across roles such as waiter, host, cashier, chef, and head chef
 (orders, kitchen, reservations, profile, and settings).
 
