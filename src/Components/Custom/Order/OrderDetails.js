@@ -406,7 +406,7 @@ const OrderDetail = () => {
             ),
             headerRight: () => (
                 <TouchableOpacity onPress={handlePresentModalPress} style={styles.headerhistoryIconButton}>
-                    <MaterialIcons name="history" size={26} color="green" />
+                    <MaterialIcons name="history" size={26} color="#102A43" />
                 </TouchableOpacity>
             ),
         });
@@ -656,7 +656,7 @@ const OrderDetail = () => {
                                                         onPress={() => handlePresentKotStatusModalPress(sortKotStatusLogs(kot.kotstatusLogs), kot.kotNo)}
                                                         style={styles.historyIconButton}
                                                     >
-                                                        <MaterialIcons name="history" size={26} color="green" />
+                                                        <MaterialIcons name="history" size={26} color="#102A43" />
                                                     </TouchableOpacity>
                                                 )}
                                             </View>
@@ -784,7 +784,7 @@ const OrderDetail = () => {
                                                                             onPress={() => handlePresentItemStatusModalPress(sortItemStatusLogs(item.itemstatusLogs), item.itemname)}
                                                                             style={styles.itemHistoryIconButton}
                                                                         >
-                                                                            <MaterialIcons name="history" size={26} color="green" />
+                                                                            <MaterialIcons name="history" size={26} color="#102A43" />
                                                                         </TouchableOpacity>
                                                                     )}
                                                                 </View>

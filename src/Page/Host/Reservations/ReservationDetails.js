@@ -835,7 +835,7 @@ const ReservationDetails = () => {
                                 disabled={updatingStatus !== null}
                             >
                                 <LinearGradient
-                                    colors={[theme.colors.success || "#1D4268", "#0B1E30"]}
+                                    colors={[theme.colors.primary, theme.colors.primaryDark]}
                                     start={{ x: 0, y: 0 }}
                                     end={{ x: 1, y: 0 }}
                                     style={styles.confirmButtonGradient}

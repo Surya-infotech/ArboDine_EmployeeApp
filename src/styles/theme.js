@@ -24,7 +24,7 @@ const theme = {
         accentDark: '#A68240',
 
         // Status Colors
-        success: '#28a745',
+        success: '#102A43',
         error: '#dc3545',
         warning: '#ffc107',
 
@@ -135,7 +135,7 @@ const theme = {
 
 theme.refreshControl = {
     tintColor: theme.colors.primary,
-    colors: [theme.colors.primary, theme.colors.success],
+    colors: [theme.colors.primary, theme.colors.accent],
     progressBackgroundColor: '#ffffff',
 };
 

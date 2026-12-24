@@ -452,7 +452,7 @@ const OrderDetail_Cashier = () => {
             ),
             headerRight: order ? () => (
                 <TouchableOpacity onPress={handlePresentModalPress} style={styles.historyIconButton}>
-                    <MaterialIcons name="history" size={26} color="green" />
+                    <MaterialIcons name="history" size={26} color="#102A43" />
                 </TouchableOpacity>
             ) : null,
         });
@@ -974,7 +974,7 @@ const OrderDetail_Cashier = () => {
                                                                 onPress={() => handlePresentItemStatusModalPress(sortItemStatusLogs(item.itemstatusLogs), item.itemname)}
                                                                 style={styles.itemHistoryIconButton}
                                                             >
-                                                                <MaterialIcons name="history" size={26} color="green" />
+                                                                <MaterialIcons name="history" size={26} color="#102A43" />
                                                             </TouchableOpacity>
                                                         )}
                                                     </View>
