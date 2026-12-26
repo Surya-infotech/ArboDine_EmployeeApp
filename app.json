@@ -2,6 +2,7 @@
   "expo": {
     "name": "ArboDine Crew: POS & Staff",
     "slug": "arbodine-crew",
+    "owner": "arbordy-business-solutions-llp",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/EmployeeLogo.png",
@@ -38,7 +39,7 @@
     "extra": {
       "BACKEND_URL": "http://192.168.31.86:8081",
       "eas": {
-        "projectId": "561117af-3f4c-4438-893a-c8f5121db689"
+        "projectId": "327327e5-b216-4e49-ba04-b7ab86ad3ecc"
       }
     },
     "plugins": [
