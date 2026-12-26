@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "ArboDine Crew: POS & Staff",
-    "slug": "SavoryOpsEmployeeApp",
+    "slug": "arbodine-crew",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/EmployeeLogo.png",
@@ -17,7 +17,7 @@
     "android": {
       "displayName": "ArboDine Crew: POS & Staff",
       "label": "ArboDine Crew: POS & Staff",
-      "package": "com.savoryops.employeeapp",
+      "package": "com.arbodine.crew",
       "googleServicesFile": "./google-services.json",
       "permissions": [
         "android.permission.CAMERA",
