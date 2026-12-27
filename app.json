@@ -12,6 +12,7 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
+      "bundleIdentifier": "com.arbodine.crew",
       "displayName": "ArboDine Crew: POS & Staff",
       "supportsTablet": true
     },
