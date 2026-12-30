@@ -63,7 +63,7 @@ const getStatusBadgeStyle = (status) => {
   switch (status) {
     case "approved":
     case "published":
-      return { bg: "#F7F5EF", text: "#102A43", border: "#E6DEC8" };
+      return { bg: "#F7F5EF", text: "#9B4948", border: "#E6DEC8" };
     case "rejected":
     case "cancelled":
       return { bg: "#FEE2E2", text: "#B91C1C", border: "#FECACA" };

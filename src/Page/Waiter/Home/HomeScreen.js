@@ -498,7 +498,7 @@ const styles = StyleSheet.create({
     marginBottom: 30,
   },
   refreshButton: {
-    backgroundColor: "#102A43",
+    backgroundColor: "#9B4948",
     paddingHorizontal: 30,
     paddingVertical: 12,
     borderRadius: 8,

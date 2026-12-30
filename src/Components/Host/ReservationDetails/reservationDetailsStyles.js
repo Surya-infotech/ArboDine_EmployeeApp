@@ -14,7 +14,7 @@ const styles = StyleSheet.create({
         marginTop: 12,
     },
     tealBoldText: {
-        color: "#0B1E30",
+        color: "#743332",
         fontWeight: "700",
     },
     depositCardTitleRow: {
@@ -45,7 +45,7 @@ const styles = StyleSheet.create({
         fontWeight: "700",
     },
     depActionBtnCollect: {
-        backgroundColor: "#102A43",
+        backgroundColor: "#9B4948",
     },
     depActionBtnPayLink: {
         backgroundColor: "#0284C7",
@@ -593,7 +593,7 @@ const styles = StyleSheet.create({
         paddingVertical: 12,
         paddingHorizontal: 16,
         borderRadius: 12,
-        backgroundColor: "#102A43",
+        backgroundColor: "#9B4948",
         marginBottom: 10,
     },
     assignTableBtnText: {

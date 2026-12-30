@@ -631,7 +631,7 @@ const styles = StyleSheet.create({
         alignSelf: 'flex-start',
     },
     sheetStatusBadge_success: {
-        backgroundColor: '#EEF3F8',
+        backgroundColor: '#F8EEEE',
     },
     sheetStatusBadge_warning: {
         backgroundColor: '#FEF3C7',
@@ -647,7 +647,7 @@ const styles = StyleSheet.create({
         fontWeight: '700',
     },
     sheetStatusBadgeText_success: {
-        color: '#102A43',
+        color: '#9B4948',
     },
     sheetStatusBadgeText_warning: {
         color: '#D97706',

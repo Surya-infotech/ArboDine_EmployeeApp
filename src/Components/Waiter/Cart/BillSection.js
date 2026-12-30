@@ -353,7 +353,7 @@ const styles = StyleSheet.create({
         marginTop: theme.spacing.xs,
     },
     membershipHighlightText: {
-        color: '#102A43',
+        color: '#9B4948',
         fontWeight: '700',
     },
     afterMembershipText: {
@@ -361,7 +361,7 @@ const styles = StyleSheet.create({
         color: '#64748B',
     },
     couponDiscountText: {
-        color: '#1D4268',
+        color: '#B55F5E',
         fontWeight: '700',
     },
     netSubtotalLabel: {
@@ -497,14 +497,14 @@ const styles = StyleSheet.create({
     depositDeductionLabel: {
         fontSize: 12.5,
         fontWeight: '600',
-        color: '#0B1E30',
+        color: '#743332',
         flex: 1,
         paddingRight: 8,
     },
     depositDeductionValue: {
         fontSize: 13,
         fontWeight: '700',
-        color: '#0B1E30',
+        color: '#743332',
     },
     depositBalanceRow: {
         flexDirection: 'row',

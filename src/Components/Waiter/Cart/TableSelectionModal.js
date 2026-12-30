@@ -255,8 +255,8 @@ const TableSelectionModal = ({
         if (seatedReservation && !hasActiveOrder) {
             return {
                 label: `${getTranslation('seated')} · #${seatedReservation.reservationid}`,
-                color: '#102A43',
-                bg: '#D8E2EC',
+                color: '#9B4948',
+                bg: '#EAD5D5',
                 border: '#C6A15B',
                 isClickable: true,
                 icon: 'event-seat',
@@ -284,9 +284,9 @@ const TableSelectionModal = ({
             default:
                 return {
                     label: getTranslation('available'),
-                    color: '#102A43',
+                    color: '#9B4948',
                     bg: '#F7F5EF',
-                    border: '#D8E2EC',
+                    border: '#EAD5D5',
                     isClickable: true,
                     icon: 'check-circle',
                 };
@@ -339,7 +339,7 @@ const TableSelectionModal = ({
                                     onPress={handleScanPress}
                                 >
                                     <LinearGradient
-                                        colors={[theme.colors.primary, theme.colors.primaryDark || '#0B1E30']}
+                                        colors={[theme.colors.primary, theme.colors.primaryDark || '#743332']}
                                         start={{ x: 0, y: 0 }}
                                         end={{ x: 1, y: 1 }}
                                         style={styles.optionIconContainer}
@@ -631,7 +631,7 @@ const TableSelectionModal = ({
 
                                                 {table.seatedReservation?.deposit?.status === 'paid' && Number(table.seatedReservation.deposit.amount || 0) > 0 && (
                                                     <View style={styles.depositPaidPill}>
-                                                        <MaterialIcons name="payments" size={12} color="#0B1E30" />
+                                                        <MaterialIcons name="payments" size={12} color="#743332" />
                                                         <Text style={styles.depositPaidPillText} numberOfLines={1}>
                                                             {getTranslation('depositpaid')} · {table.seatedReservation.deposit.currencySymbol || ''}{Number(table.seatedReservation.deposit.amount).toFixed(2)}
                                                         </Text>
@@ -699,7 +699,7 @@ const styles = StyleSheet.create({
         width: 64,
         height: 64,
         borderRadius: 32,
-        backgroundColor: '#EEF3F8',
+        backgroundColor: '#F8EEEE',
         justifyContent: 'center',
         alignItems: 'center',
         marginBottom: 12,
@@ -740,7 +740,7 @@ const styles = StyleSheet.create({
         marginRight: 14,
     },
     manualIconContainer: {
-        backgroundColor: '#EEF3F8',
+        backgroundColor: '#F8EEEE',
     },
     optionTextContainer: {
         flex: 1,
@@ -765,7 +765,7 @@ const styles = StyleSheet.create({
     fastBadgeText: {
         fontSize: 10,
         fontWeight: '700',
-        color: '#102A43',
+        color: '#9B4948',
     },
     optionDescription: {
         fontSize: 13,
@@ -1029,14 +1029,14 @@ const styles = StyleSheet.create({
         paddingHorizontal: 7,
         paddingVertical: 3,
         borderRadius: 6,
-        backgroundColor: '#EEF3F8',
+        backgroundColor: '#F8EEEE',
         borderWidth: 1,
         borderColor: '#DFC48C',
     },
     depositPaidPillText: {
         fontSize: 10,
         fontWeight: '700',
-        color: '#0B1E30',
+        color: '#743332',
         flex: 1,
     },
 });

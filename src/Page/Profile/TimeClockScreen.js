@@ -76,7 +76,7 @@ const getAttendanceBadge = (status) => {
     case "clocked_in":
       return {
         bg: "#F7F5EF",
-        text: "#102A43",
+        text: "#9B4948",
         border: "#E6DEC8",
         labelKey: "statusclockedin",
       };

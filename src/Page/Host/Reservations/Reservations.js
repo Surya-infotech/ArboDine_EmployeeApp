@@ -125,7 +125,7 @@ const Reservations_Host = () => {
             case "pendingpayment":
                 return { bg: "#FEF3C7", text: "#B45309", icon: "payments" };
             case "confirmed":
-                return { bg: "#D8E2EC", text: "#1D4268", icon: "check-circle" };
+                return { bg: "#EAD5D5", text: "#B55F5E", icon: "check-circle" };
             case "rejected":
                 return { bg: "#FEE2E2", text: "#DC2626", icon: "cancel" };
             case "cancelled":
@@ -227,7 +227,7 @@ const Reservations_Host = () => {
                                             <View
                                                 style={[
                                                     styles.membershipBadge,
-                                                    { backgroundColor: item.membership.badgeColor || '#102A43' },
+                                                    { backgroundColor: item.membership.badgeColor || '#9B4948' },
                                                 ]}
                                             >
                                                 <Text style={styles.membershipBadgeText}>
@@ -413,11 +413,11 @@ const styles = StyleSheet.create({
         fontWeight: "700",
     },
     depositPaidChip: {
-        backgroundColor: "#EEF3F8",
+        backgroundColor: "#F8EEEE",
         borderColor: "#DFC48C",
     },
     depositPaidText: {
-        color: "#0B1E30",
+        color: "#743332",
     },
     depositRefundedChip: {
         backgroundColor: "#E0E7FF",

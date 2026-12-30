@@ -18,7 +18,7 @@ import SearchBar from '../../../Components/Custom/SearchBar/SearchBar';
 const RadioButton = ({ selected, onPress }) => (
     <TouchableOpacity style={styles.radioButtonContainer} onPress={onPress} activeOpacity={0.6}  >
         <LinearGradient
-            colors={selected ? ['#102A43', '#0B1E30'] : ['#FFFFFF', '#F5F5F5']}
+            colors={selected ? ['#9B4948', '#743332'] : ['#FFFFFF', '#F5F5F5']}
             style={styles.radioButton}
         >
             {selected && (
@@ -285,7 +285,7 @@ const Cheflist = () => {
 
     const renderEmployeeItem = ({ item }) => (
         <LinearGradient
-            colors={item.employeeid === selectedEmployeeId ? ['#102A43', '#0B1E30'] : ['#FFFFFF', '#F8F9FA']}
+            colors={item.employeeid === selectedEmployeeId ? ['#9B4948', '#743332'] : ['#FFFFFF', '#F8F9FA']}
             style={[styles.employeeCardContainer, item.employeeid === selectedEmployeeId && styles.selectedEmployeeCard]}
         >
             <TouchableOpacity
@@ -322,13 +322,13 @@ const Cheflist = () => {
                             </Text>
                             {item.isAiRecommended && (
                                 <View style={styles.aiRecommendedPill}>
-                                    <MaterialIcons name="auto-awesome" size={11} color="#0B1E30" />
+                                    <MaterialIcons name="auto-awesome" size={11} color="#743332" />
                                     <Text style={styles.aiRecommendedText}>{getTranslation("leastbusy")}</Text>
                                 </View>
                             )}
                         </View>
                         <View style={styles.contactRow}>
-                            <MaterialIcons name="phone" size={14} color={item.employeeid === selectedEmployeeId ? "#EEF3F8" : "#666"} style={styles.contactIcon} />
+                            <MaterialIcons name="phone" size={14} color={item.employeeid === selectedEmployeeId ? "#F8EEEE" : "#666"} style={styles.contactIcon} />
                             <Text style={[styles.employeeDetail, item.employeeid === selectedEmployeeId && styles.selectedEmployeeDetail]}>
                                 {item.mobileNumber}
                                 {item.activeAssignedItems !== null && item.activeAssignedItems !== undefined
@@ -388,7 +388,7 @@ const Cheflist = () => {
                             </View>
                         </ScrollView>
                         <View style={styles.buttonContainer}>
-                            <LinearGradient colors={['#102A43', '#C6A15B']} style={styles.assignButton}  >
+                            <LinearGradient colors={['#9B4948', '#C6A15B']} style={styles.assignButton}  >
                                 <TouchableOpacity
                                     style={styles.buttonInner}
                                     onPress={selectedEmployeeId ? handleAssign : handleSelfAssign}
@@ -406,7 +406,7 @@ const Cheflist = () => {
                         <View style={styles.centered}>
                             <Icon name="users" size={60} color="#ccc" style={styles.noDataIcon} />
                             <Text style={styles.noDataText}>{getTranslation("noemployeefoundinyourbranch")}</Text>
-                            <LinearGradient colors={['#102A43', '#C6A15B']} style={styles.assignButton}  >
+                            <LinearGradient colors={['#9B4948', '#C6A15B']} style={styles.assignButton}  >
                                 <TouchableOpacity style={styles.buttonInner} onPress={handleSelfAssign} disabled={assigning}  >
                                     <Text style={styles.buttonText}>{getTranslation("selfassign")}</Text>
                                 </TouchableOpacity>
@@ -495,7 +495,7 @@ const styles = StyleSheet.create({
     selectedEmployeeCard: {
         shadowOpacity: 0.3,
         elevation: 8,
-        shadowColor: '#102A43',
+        shadowColor: '#9B4948',
     },
     employeeInfo: {
         flex: 1,
@@ -539,7 +539,7 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         alignItems: 'center',
         gap: 3,
-        backgroundColor: '#EEF3F8',
+        backgroundColor: '#F8EEEE',
         borderWidth: 1,
         borderColor: '#DFC48C',
         borderRadius: 999,
@@ -550,7 +550,7 @@ const styles = StyleSheet.create({
     aiRecommendedText: {
         fontSize: 10.5,
         fontWeight: '700',
-        color: '#0B1E30',
+        color: '#743332',
     },
     employeeDetail: {
         fontSize: 13,
@@ -564,7 +564,7 @@ const styles = StyleSheet.create({
         borderColor: '#FFFFFF',
     },
     selectedEmployeeDetail: {
-        color: '#EEF3F8',
+        color: '#F8EEEE',
     },
     radioButtonContainer: {
         padding: 6,
@@ -575,7 +575,7 @@ const styles = StyleSheet.create({
         width: 18,
         borderRadius: 9,
         borderWidth: 2,
-        borderColor: '#102A43',
+        borderColor: '#9B4948',
         alignItems: 'center',
         justifyContent: 'center',
     },
@@ -598,7 +598,7 @@ const styles = StyleSheet.create({
         alignItems: 'center',
         marginTop: 10,
         overflow: 'hidden',
-        shadowColor: '#102A43',
+        shadowColor: '#9B4948',
         shadowOffset: { width: 0, height: 4 },
         shadowOpacity: 0.3,
         shadowRadius: 8,
@@ -621,7 +621,7 @@ const styles = StyleSheet.create({
         padding: 15,
         borderRadius: 12,
         marginBottom: 10,
-        shadowColor: '#102A43',
+        shadowColor: '#9B4948',
         shadowOffset: { width: 0, height: 2 },
         shadowOpacity: 0.2,
         shadowRadius: 4,
@@ -630,7 +630,7 @@ const styles = StyleSheet.create({
     assignmentDetailsText: {
         fontSize: 16,
         fontWeight: '500',
-        color: '#102A43',
+        color: '#9B4948',
         textAlign: 'center',
     },
 });

@@ -116,7 +116,7 @@ const Home_Host = () => {
     const getAvailabilityStyle = (availiblity) => {
         const status = (availiblity || "").toLowerCase().trim();
         const map = {
-            available: { color: "#102A43", icon: "check-circle", gradient: ["#102A43", "#C6A15B"] },
+            available: { color: "#9B4948", icon: "check-circle", gradient: ["#9B4948", "#C6A15B"] },
             occupied: { color: "#E53935", icon: "people", gradient: ["#E53935", "#EF5350"] },
             clearing: { color: "#FF9800", icon: "cleaning-services", gradient: ["#FF9800", "#FFB74D"] },
             reserved: { color: "#2196F3", icon: "event-seat", gradient: ["#2196F3", "#42A5F5"] },

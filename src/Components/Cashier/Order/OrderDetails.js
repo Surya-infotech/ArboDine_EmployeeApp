@@ -452,7 +452,7 @@ const OrderDetail_Cashier = () => {
             ),
             headerRight: order ? () => (
                 <TouchableOpacity onPress={handlePresentModalPress} style={styles.historyIconButton}>
-                    <MaterialIcons name="history" size={26} color="#102A43" />
+                    <MaterialIcons name="history" size={26} color="#9B4948" />
                 </TouchableOpacity>
             ) : null,
         });
@@ -974,7 +974,7 @@ const OrderDetail_Cashier = () => {
                                                                 onPress={() => handlePresentItemStatusModalPress(sortItemStatusLogs(item.itemstatusLogs), item.itemname)}
                                                                 style={styles.itemHistoryIconButton}
                                                             >
-                                                                <MaterialIcons name="history" size={26} color="#102A43" />
+                                                                <MaterialIcons name="history" size={26} color="#9B4948" />
                                                             </TouchableOpacity>
                                                         )}
                                                     </View>
@@ -1237,7 +1237,7 @@ const OrderDetail_Cashier = () => {
                                         <MaterialIcons
                                             name="qr-code-2"
                                             size={20}
-                                            color={paymentMethod === PAYMENT_QR ? '#FFFFFF' : '#102A43'}
+                                            color={paymentMethod === PAYMENT_QR ? '#FFFFFF' : '#9B4948'}
                                         />
                                         <Text
                                             style={[
@@ -1673,7 +1673,7 @@ const styles = StyleSheet.create({
         backgroundColor: '#FFFFFF',
     },
     vegBadge: {
-        borderColor: '#102A43',
+        borderColor: '#9B4948',
     },
     nonVegBadge: {
         borderColor: '#C62828',
@@ -1703,7 +1703,7 @@ const styles = StyleSheet.create({
         marginTop: theme.spacing.sm,
         backgroundColor: '#F7F5EF',
         borderWidth: 1,
-        borderColor: '#D8E2EC',
+        borderColor: '#EAD5D5',
         borderRadius: 9,
         padding: 10,
     },
@@ -1717,7 +1717,7 @@ const styles = StyleSheet.create({
         width: 7,
         height: 7,
         borderRadius: 3.5,
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
     },
     bundleBoxHeadingText: {
         fontSize: 11,
@@ -1730,13 +1730,13 @@ const styles = StyleSheet.create({
         paddingHorizontal: 6,
         paddingVertical: 1,
         borderRadius: 10,
-        backgroundColor: '#EEF3F8',
+        backgroundColor: '#F8EEEE',
         marginLeft: 2,
     },
     bundleCountPillText: {
         fontSize: 10,
         fontWeight: '700',
-        color: '#102A43',
+        color: '#9B4948',
     },
     bundleItemsFlow: {
         flexDirection: 'column',
@@ -1754,7 +1754,7 @@ const styles = StyleSheet.create({
         borderRadius: 6,
     },
     bundlePillQty: {
-        backgroundColor: '#EEF3F8',
+        backgroundColor: '#F8EEEE',
         paddingHorizontal: 6,
         paddingVertical: 1,
         borderRadius: 4,
@@ -1765,7 +1765,7 @@ const styles = StyleSheet.create({
     bundlePillQtyText: {
         fontSize: 11,
         fontWeight: '700',
-        color: '#102A43',
+        color: '#9B4948',
     },
     bundlePillUnlimited: {
         backgroundColor: '#F3E8FF',
@@ -1805,7 +1805,7 @@ const styles = StyleSheet.create({
         color: '#111827',
     },
     vegDot: {
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
     },
     nonVegDot: {
         backgroundColor: '#C62828',
@@ -2150,7 +2150,7 @@ const styles = StyleSheet.create({
     closeOrderButton: {
         alignItems: 'center',
         justifyContent: 'center',
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
         paddingVertical: 10,
         paddingHorizontal: 20,
         borderRadius: 8,
@@ -2202,7 +2202,7 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         alignItems: 'center',
         justifyContent: 'center',
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
         paddingVertical: 12,
         paddingHorizontal: 20,
         borderRadius: 8,
@@ -2333,8 +2333,8 @@ const styles = StyleSheet.create({
         fontWeight: theme.fontWeights.bold,
     },
     payByQrTabSelected: {
-        borderColor: '#102A43',
-        backgroundColor: '#102A43',
+        borderColor: '#9B4948',
+        backgroundColor: '#9B4948',
     },
     payByQrTabTextSelected: {
         color: '#FFFFFF',
@@ -2351,7 +2351,7 @@ const styles = StyleSheet.create({
         ...theme.shadows.medium,
     },
     payByQrConfirmButton: {
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
     },
     paymentConfirmButtonDisabled: {
         opacity: 0.55,

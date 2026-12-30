@@ -312,7 +312,7 @@ const ItemDetails = () => {
                 <View style={styles.contentContainer}>
                     <View style={styles.detailsCard}>
                         <LinearGradient
-                            colors={['#102A43', '#C6A15B']}
+                            colors={['#9B4948', '#C6A15B']}
                             start={{ x: 0, y: 0 }}
                             end={{ x: 1, y: 0 }}
                             style={styles.cardAccentBar}
@@ -355,7 +355,7 @@ const ItemDetails = () => {
                     {itemDetails.addons && itemDetails.addons.length > 0 && (
                         <View style={styles.addonsSection}>
                             <LinearGradient
-                                colors={['#102A43', '#C6A15B']}
+                                colors={['#9B4948', '#C6A15B']}
                                 start={{ x: 0, y: 0 }}
                                 end={{ x: 1, y: 0 }}
                                 style={styles.cardAccentBar}
@@ -400,7 +400,7 @@ const ItemDetails = () => {
                                                 <MaterialIcons
                                                     name={selectedAddons[addonId] ? "check-circle" : "add-circle-outline"}
                                                     size={24}
-                                                    color={selectedAddons[addonId] ? "#102A43" : "#ddd"}
+                                                    color={selectedAddons[addonId] ? "#9B4948" : "#ddd"}
                                                 />
                                             </TouchableOpacity>
                                         );
@@ -419,7 +419,7 @@ const ItemDetails = () => {
                     activeOpacity={0.8}
                 >
                     <LinearGradient
-                        colors={['#102A43', '#0B1E30']}
+                        colors={['#9B4948', '#743332']}
                         style={styles.addButtonGradient}
                         start={{ x: 0, y: 0 }}
                         end={{ x: 1, y: 0 }}
@@ -451,7 +451,7 @@ const styles = StyleSheet.create({
         position: 'absolute',
         right: -10,
         top: -8,
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
         borderRadius: 10,
         width: 18,
         height: 18,
@@ -575,7 +575,7 @@ const styles = StyleSheet.create({
         width: 32,
         height: 32,
         borderRadius: 8,
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
         justifyContent: 'center',
         alignItems: 'center',
     },
@@ -600,7 +600,7 @@ const styles = StyleSheet.create({
         padding: 12,
         borderRadius: 10,
         borderLeftWidth: 3,
-        borderLeftColor: '#102A43',
+        borderLeftColor: '#9B4948',
     },
     addonsSection: {
         backgroundColor: '#fff',
@@ -630,10 +630,10 @@ const styles = StyleSheet.create({
         width: 44,
         height: 44,
         borderRadius: 12,
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
         justifyContent: 'center',
         alignItems: 'center',
-        shadowColor: '#102A43',
+        shadowColor: '#9B4948',
         shadowOffset: { width: 0, height: 2 },
         shadowOpacity: 0.3,
         shadowRadius: 4,
@@ -672,7 +672,7 @@ const styles = StyleSheet.create({
     },
     selectedAddonItem: {
         backgroundColor: '#F7F5EF',
-        borderColor: '#102A43',
+        borderColor: '#9B4948',
     },
     addonTextContainer: {
         flex: 1,
@@ -686,7 +686,7 @@ const styles = StyleSheet.create({
     },
     addonPrice: {
         fontSize: 13,
-        color: '#102A43',
+        color: '#9B4948',
         fontWeight: '800',
     },
     bottomButtonWrapper: {
@@ -708,7 +708,7 @@ const styles = StyleSheet.create({
     addButton: {
         borderRadius: 16,
         overflow: 'hidden',
-        shadowColor: '#102A43',
+        shadowColor: '#9B4948',
         shadowOffset: { width: 0, height: 4 },
         shadowOpacity: 0.3,
         shadowRadius: 8,
@@ -746,7 +746,7 @@ const styles = StyleSheet.create({
         elevation: 6,
     },
     vegBadge: {
-        borderColor: '#102A43',
+        borderColor: '#9B4948',
     },
     nonVegBadge: {
         borderColor: '#C62828',
@@ -757,7 +757,7 @@ const styles = StyleSheet.create({
         borderRadius: 5,
     },
     vegDot: {
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
     },
     nonVegDot: {
         backgroundColor: '#C62828',

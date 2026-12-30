@@ -35,7 +35,7 @@ const STATUS_BADGE_MAP = {
   DRAFT: { bg: '#F3F4F6', text: '#6B7280', border: '#E5E7EB', dot: '#6B7280', key: 'draft' },
   IN_PROGRESS: { bg: '#E0F2FE', text: '#0369A1', border: '#BAE6FD', dot: '#0284C7', key: 'inprogress' },
   PENDING_APPROVAL: { bg: '#FEF3C7', text: '#B45309', border: '#FDE68A', dot: '#D97706', key: 'pendingapproval' },
-  COMPLETED: { bg: '#F7F5EF', text: '#102A43', border: '#E6DEC8', dot: '#102A43', key: 'completed' },
+  COMPLETED: { bg: '#F7F5EF', text: '#9B4948', border: '#E6DEC8', dot: '#9B4948', key: 'completed' },
   CANCELLED: { bg: '#FEE2E2', text: '#B91C1C', border: '#FECACA', dot: '#DC2626', key: 'cancelled' },
 };
 
@@ -46,7 +46,7 @@ const getTabGradientColors = (tabId) => {
     case 'PENDING_APPROVAL':
       return ['#D97706', '#D97706CC'];
     case 'COMPLETED':
-      return ['#102A43', '#102A43CC'];
+      return ['#9B4948', '#102A43CC'];
     default:
       return ['#607D8B', '#455A64'];
   }

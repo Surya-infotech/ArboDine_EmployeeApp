@@ -422,7 +422,7 @@ const styles = StyleSheet.create({
     ...theme.shadows.medium,
   },
   floatingPillSuccess: {
-    backgroundColor: 'rgba(16, 42, 67, 0.94)',
+    backgroundColor: 'rgba(155, 73, 72, 0.94)',
   },
   floatingPillError: {
     backgroundColor: 'rgba(185, 28, 28, 0.94)',
@@ -444,7 +444,7 @@ const styles = StyleSheet.create({
     width: 82,
     height: 82,
     borderRadius: 41,
-    backgroundColor: 'rgba(16, 42, 67, 0.2)',
+    backgroundColor: 'rgba(155, 73, 72, 0.2)',
     justifyContent: 'center',
     alignItems: 'center',
     marginBottom: 16,

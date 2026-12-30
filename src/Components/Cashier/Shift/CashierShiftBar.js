@@ -60,7 +60,7 @@ const CashierShiftBar = () => {
                         <MaterialIcons
                             name="point-of-sale"
                             size={16}
-                            color={isOpen ? '#102A43' : '#6B7280'}
+                            color={isOpen ? '#9B4948' : '#6B7280'}
                         />
                         <Text style={styles.stationText} numberOfLines={1}>
                             {selectedStation?.posstationname || getTranslation('posstation')}
@@ -135,7 +135,7 @@ const CashierShiftBar = () => {
                         <MaterialIcons
                             name="account-balance-wallet"
                             size={15}
-                            color={isOpen ? '#0B1E30' : '#9CA3AF'}
+                            color={isOpen ? '#743332' : '#9CA3AF'}
                         />
                         <Text style={[styles.drawerBalanceText, !isOpen && styles.textInactive]}>
                             {getTranslation('drawerbalance')}:{' '}
@@ -244,12 +244,12 @@ const styles = StyleSheet.create({
         width: 8,
         height: 8,
         borderRadius: 4,
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
     },
     shiftOpenText: {
         fontSize: 12,
         fontWeight: '700',
-        color: '#0B1E30',
+        color: '#743332',
     },
     shiftClosedPill: {
         flexDirection: 'row',
@@ -283,11 +283,11 @@ const styles = StyleSheet.create({
         flexDirection: 'row',
         alignItems: 'center',
         gap: 6,
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
         paddingVertical: 7,
         paddingHorizontal: 14,
         borderRadius: 8,
-        shadowColor: '#102A43',
+        shadowColor: '#9B4948',
         shadowOffset: { width: 0, height: 2 },
         shadowOpacity: 0.25,
         shadowRadius: 3,
@@ -325,7 +325,7 @@ const styles = StyleSheet.create({
         gap: 6,
         backgroundColor: '#F7F5EF',
         borderWidth: 1,
-        borderColor: '#D8E2EC',
+        borderColor: '#EAD5D5',
         paddingVertical: 6,
         paddingHorizontal: 12,
         borderRadius: 8,
@@ -333,11 +333,11 @@ const styles = StyleSheet.create({
     drawerBalanceText: {
         fontSize: 12,
         fontWeight: '600',
-        color: '#0B1E30',
+        color: '#743332',
     },
     drawerBalanceAmount: {
         fontWeight: '800',
-        color: '#0B1E30',
+        color: '#743332',
     },
     endShiftBtn: {
         flexDirection: 'row',

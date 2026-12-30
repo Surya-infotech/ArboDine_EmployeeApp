@@ -322,7 +322,7 @@ const styles = StyleSheet.create({
         elevation: 5,
     },
     vegBadge: {
-        borderColor: '#102A43',
+        borderColor: '#9B4948',
     },
     nonVegBadge: {
         borderColor: '#C62828',
@@ -333,7 +333,7 @@ const styles = StyleSheet.create({
         borderRadius: 5,
     },
     vegDot: {
-        backgroundColor: '#102A43',
+        backgroundColor: '#9B4948',
     },
     nonVegDot: {
         backgroundColor: '#C62828',

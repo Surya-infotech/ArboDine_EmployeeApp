@@ -674,7 +674,7 @@ const styles = StyleSheet.create({
     marginTop: 6,
     fontSize: theme.fontSizes.xs,
     fontWeight: theme.fontWeights.semibold,
-    color: '#0B1E30',
+    color: '#743332',
   },
   blockedNoteText: {
     marginTop: 6,
@@ -707,7 +707,7 @@ const styles = StyleSheet.create({
     width: 34,
     height: 34,
     borderRadius: theme.borderRadius.md,
-    backgroundColor: '#102A43',
+    backgroundColor: '#9B4948',
     justifyContent: 'center',
     alignItems: 'center',
   },
@@ -726,14 +726,14 @@ const styles = StyleSheet.create({
   appliedCode: {
     fontSize: theme.fontSizes.base,
     fontWeight: theme.fontWeights.extrabold,
-    color: '#0B1E30',
+    color: '#743332',
     letterSpacing: 0.4,
   },
   pausedTextDark: {
     color: '#92400E',
   },
   appliedBadge: {
-    backgroundColor: '#EEF3F8',
+    backgroundColor: '#F8EEEE',
     paddingHorizontal: 6,
     paddingVertical: 2,
     borderRadius: 6,
@@ -744,7 +744,7 @@ const styles = StyleSheet.create({
   appliedBadgeText: {
     fontSize: theme.fontSizes.xs,
     fontWeight: theme.fontWeights.bold,
-    color: '#0B1E30',
+    color: '#743332',
   },
   pausedTag: {
     backgroundColor: '#FDE68A',
@@ -759,7 +759,7 @@ const styles = StyleSheet.create({
   },
   appliedSavings: {
     fontSize: theme.fontSizes.sm,
-    color: '#0B1E30',
+    color: '#743332',
     fontWeight: theme.fontWeights.semibold,
     marginTop: 2,
   },
@@ -874,10 +874,10 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   codeChip: {
-    backgroundColor: '#EEF3F8',
+    backgroundColor: '#F8EEEE',
     borderWidth: 1,
     borderStyle: 'dashed',
-    borderColor: '#102A43',
+    borderColor: '#9B4948',
     borderRadius: 6,
     paddingHorizontal: 8,
     paddingVertical: 3,
@@ -885,7 +885,7 @@ const styles = StyleSheet.create({
   codeChipText: {
     fontSize: theme.fontSizes.sm,
     fontWeight: theme.fontWeights.extrabold,
-    color: '#0B1E30',
+    color: '#743332',
     letterSpacing: 0.5,
   },
   discountBadgeText: {
@@ -894,7 +894,7 @@ const styles = StyleSheet.create({
     color: theme.colors.primary,
   },
   membersOnlyChip: {
-    backgroundColor: '#D8E2EC',
+    backgroundColor: '#EAD5D5',
     paddingHorizontal: 7,
     paddingVertical: 2,
     borderRadius: 6,
@@ -902,7 +902,7 @@ const styles = StyleSheet.create({
   membersOnlyChipText: {
     fontSize: theme.fontSizes.xs,
     fontWeight: theme.fontWeights.bold,
-    color: '#0B1E30',
+    color: '#743332',
   },
   offerApplyBtn: {
     backgroundColor: theme.colors.primary,

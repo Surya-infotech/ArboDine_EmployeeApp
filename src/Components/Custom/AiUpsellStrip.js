@@ -140,7 +140,7 @@ const styles = StyleSheet.create({
     borderRadius: theme.borderRadius.lg,
     backgroundColor: '#F7F5EF',
     borderWidth: 1,
-    borderColor: '#D8E2EC',
+    borderColor: '#EAD5D5',
     ...theme.shadows.small,
   },
   headerRow: {
@@ -152,7 +152,7 @@ const styles = StyleSheet.create({
   headerText: {
     fontSize: 12,
     fontWeight: '700',
-    color: '#0B1E30',
+    color: '#743332',
   },
   scrollRow: {
     gap: 8,
@@ -178,7 +178,7 @@ const styles = StyleSheet.create({
   chipPrice: {
     fontSize: 12,
     fontWeight: '700',
-    color: '#0B1E30',
+    color: '#743332',
   },
 });
 

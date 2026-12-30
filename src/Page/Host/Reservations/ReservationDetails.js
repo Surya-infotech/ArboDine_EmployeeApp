@@ -567,7 +567,7 @@ const ReservationDetails = () => {
                     </View>
                     {Boolean(reservation?.membership && (reservation.membership.planname || reservation.membership.badgeText || reservation.membership.priorityReservation)) && (() => {
                         const vip = reservation.membership;
-                        const accentColor = vip.badgeColor || "#102A43";
+                        const accentColor = vip.badgeColor || "#9B4948";
                         return (
                             <View
                                 style={[
@@ -665,7 +665,7 @@ const ReservationDetails = () => {
                         </View>
                         <View style={[styles.detailRow, styles.detailRowPaired]}>
                             <LinearGradient colors={["#102A4320", "#102A4310"]} style={styles.detailIconContainer}>
-                                <MaterialIcons name="access-time" size={20} color="#102A43" />
+                                <MaterialIcons name="access-time" size={20} color="#9B4948" />
                             </LinearGradient>
                             <View style={styles.flexOne}>
                                 <Text style={styles.detailValue}>{reservation.reservationtime ?? "—"}</Text>
@@ -730,7 +730,7 @@ const ReservationDetails = () => {
                     {reservation.linkedOrderNo != null && (
                         <View style={styles.detailRow}>
                             <LinearGradient colors={["#102A4320", "#102A4310"]} style={styles.detailIconContainer}>
-                                <MaterialIcons name="receipt-long" size={20} color="#102A43" />
+                                <MaterialIcons name="receipt-long" size={20} color="#9B4948" />
                             </LinearGradient>
                             <View style={styles.flexOne}>
                                 <Text style={[styles.detailValue, styles.tealBoldText]}>

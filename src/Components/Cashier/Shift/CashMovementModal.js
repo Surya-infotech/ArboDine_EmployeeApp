@@ -65,7 +65,7 @@ const CashMovementModal = ({ visible, onClose }) => {
                 <View style={styles.card}>
                     <View style={styles.header}>
                         <View style={styles.headerLeft}>
-                            <View style={[styles.iconCircle, { backgroundColor: type === 'CASH_IN' ? '#102A43' : '#F59E0B' }]}>
+                            <View style={[styles.iconCircle, { backgroundColor: type === 'CASH_IN' ? '#9B4948' : '#F59E0B' }]}>
                                 <MaterialIcons
                                     name={type === 'CASH_IN' ? 'add-circle-outline' : 'remove-circle-outline'}
                                     size={22}
@@ -104,7 +104,7 @@ const CashMovementModal = ({ visible, onClose }) => {
                                 <MaterialIcons
                                     name="arrow-downward"
                                     size={16}
-                                    color={type === 'CASH_IN' ? '#fff' : '#102A43'}
+                                    color={type === 'CASH_IN' ? '#fff' : '#9B4948'}
                                 />
                                 <Text style={[styles.toggleText, type === 'CASH_IN' && styles.toggleTextActive]}>
                                     {getTranslation('cashinaddtofloat')}
@@ -294,8 +294,8 @@ const styles = StyleSheet.create({
         backgroundColor: '#F9FAFB',
     },
     toggleActiveCashIn: {
-        borderColor: '#102A43',
-        backgroundColor: '#102A43',
+        borderColor: '#9B4948',
+        backgroundColor: '#9B4948',
     },
     toggleActiveCashOut: {
         borderColor: '#EF4444',

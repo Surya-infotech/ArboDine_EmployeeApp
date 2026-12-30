@@ -59,7 +59,7 @@ const Order_Chef = () => {
         switch (itemType) {
             case 'Veg': return '#4CAF50';
             case 'Non-Veg': return '#F44336';
-            default: return '#102A43';
+            default: return '#9B4948';
         }
     };
     const [selectedTab, setSelectedTab] = useState(initialTab || 'All');
@@ -357,7 +357,7 @@ const Order_Chef = () => {
                             {isDeal && bundleItems.length > 0 && (
                                 <View style={styles.bundleIncludesSection}>
                                     <View style={styles.bundleIncludesHeader}>
-                                        <MaterialIcons name="restaurant" size={13} color="#0B1E30" />
+                                        <MaterialIcons name="restaurant" size={13} color="#743332" />
                                         <Text style={styles.bundleIncludesHeaderText}>
                                             {(getTranslation("includeditems")).toUpperCase()}
                                         </Text>
@@ -653,7 +653,7 @@ const styles = StyleSheet.create({
         marginTop: 8,
         backgroundColor: '#F7F5EF',
         borderWidth: 1,
-        borderColor: '#EEF3F8',
+        borderColor: '#F8EEEE',
         borderRadius: 8,
         padding: 8,
     },
@@ -666,11 +666,11 @@ const styles = StyleSheet.create({
     bundleIncludesHeaderText: {
         fontSize: 10.5,
         fontWeight: '700',
-        color: '#0B1E30',
+        color: '#743332',
         letterSpacing: 0.5,
     },
     bundleCountPill: {
-        backgroundColor: '#EEF3F8',
+        backgroundColor: '#F8EEEE',
         paddingHorizontal: 6,
         paddingVertical: 1,
         borderRadius: 10,
@@ -679,7 +679,7 @@ const styles = StyleSheet.create({
     bundleCountPillText: {
         fontSize: 10,
         fontWeight: '700',
-        color: '#102A43',
+        color: '#9B4948',
     },
     bundleItemsFlow: {
         flexDirection: 'column',
@@ -697,7 +697,7 @@ const styles = StyleSheet.create({
         borderRadius: 6,
     },
     bundlePillQty: {
-        backgroundColor: '#EEF3F8',
+        backgroundColor: '#F8EEEE',
         paddingHorizontal: 5,
         paddingVertical: 1,
         borderRadius: 4,
@@ -708,7 +708,7 @@ const styles = StyleSheet.create({
     bundlePillQtyText: {
         fontSize: 10.5,
         fontWeight: '700',
-        color: '#102A43',
+        color: '#9B4948',
     },
     bundlePillUnlimited: {
         backgroundColor: '#F3E8FF',

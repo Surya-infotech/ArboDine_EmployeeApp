@@ -6,7 +6,7 @@ const SEGMENT_STYLES = {
   VIP: { bg: '#FEF3C7', text: '#92400E' },
   Frequent: { bg: '#DBEAFE', text: '#1D4ED8' },
   Dormant: { bg: '#FEE2E2', text: '#B91C1C' },
-  New: { bg: '#EEF3F8', text: '#0B1E30' },
+  New: { bg: '#F8EEEE', text: '#743332' },
 };
 
 const GuestInsightStrip = ({
@@ -48,7 +48,7 @@ const GuestInsightStrip = ({
           <View
             style={[
               styles.memberBadge,
-              { backgroundColor: guestSummary.activeMembershipBadge.badgeColor || '#102A43' },
+              { backgroundColor: guestSummary.activeMembershipBadge.badgeColor || '#9B4948' },
             ]}
           >
             <Text style={styles.memberBadgeText}>
@@ -66,7 +66,7 @@ const GuestInsightStrip = ({
 
         {showRewards && Number(guestSummary.walletBalance) > 0 && (
           <View style={[styles.pointsPill, styles.walletPill]}>
-            <MaterialIcons name="account-balance-wallet" size={12} color="#0B1E30" />
+            <MaterialIcons name="account-balance-wallet" size={12} color="#743332" />
             <Text style={[styles.pointsText, styles.walletText]}>
               {typeof formatPrice === 'function'
                 ? formatPrice(guestSummary.walletBalance)
@@ -123,7 +123,7 @@ const styles = StyleSheet.create({
     borderRadius: 10,
     backgroundColor: '#F7F5EF',
     borderWidth: 1,
-    borderColor: '#D8E2EC',
+    borderColor: '#EAD5D5',
     gap: 6,
   },
   topRow: {
@@ -179,7 +179,7 @@ const styles = StyleSheet.create({
     borderColor: '#DFC48C',
   },
   walletText: {
-    color: '#0B1E30',
+    color: '#743332',
   },
   metricsRow: {
     flexDirection: 'row',
@@ -209,7 +209,7 @@ const styles = StyleSheet.create({
   notesSection: {
     paddingTop: 6,
     borderTopWidth: 1,
-    borderTopColor: '#D8E2EC',
+    borderTopColor: '#EAD5D5',
     gap: 5,
   },
   dietaryWrap: {
@@ -231,7 +231,7 @@ const styles = StyleSheet.create({
   noteText: {
     fontSize: 12,
     fontWeight: '600',
-    color: '#0B1E30',
+    color: '#743332',
     lineHeight: 17,
   },
 });

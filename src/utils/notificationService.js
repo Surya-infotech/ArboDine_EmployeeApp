@@ -501,7 +501,7 @@ export const getCategoryInfo = (type) => {
             };
         case 'table':
             return {
-                color: '#1D4268',
+                color: '#B55F5E',
                 bgColor: '#F7F5EF',
                 labelKey: 'table',
                 icon: 'table-restaurant',
@@ -536,7 +536,7 @@ export const getCategoryInfo = (type) => {
             };
         case 'shift':
             return {
-                color: '#102A43',
+                color: '#9B4948',
                 bgColor: '#F7F5EF',
                 labelKey: 'myschedule',
                 icon: 'schedule',

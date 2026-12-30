@@ -1001,7 +1001,7 @@ const styles = StyleSheet.create({
     borderBottomRightRadius: theme.borderRadius.lg,
   },
   catCategoryInfoSelected: {
-    backgroundColor: 'rgba(16, 42, 67,0.08)',
+    backgroundColor: 'rgba(155, 73, 72,0.08)',
   },
   catCategoryName: {
     fontSize: theme.fontSizes.xs + 1,
@@ -1200,7 +1200,7 @@ const styles = StyleSheet.create({
     borderRadius: theme.borderRadius.md,
     marginBottom: theme.spacing.xs + 2,
     borderWidth: 1,
-    borderColor: 'rgba(16, 42, 67,0.16)',
+    borderColor: 'rgba(155, 73, 72,0.16)',
     overflow: 'hidden',
     ...theme.shadows.small,
     shadowOpacity: 0.07,
@@ -1226,7 +1226,7 @@ const styles = StyleSheet.create({
     overflow: 'hidden',
     backgroundColor: theme.colors.backgroundGray,
     borderWidth: StyleSheet.hairlineWidth,
-    // borderColor: 'rgba(16, 42, 67,0.14)',
+    // borderColor: 'rgba(155, 73, 72,0.14)',
     flexShrink: 0,
   },
   thumbTouchable: {
@@ -1266,7 +1266,7 @@ const styles = StyleSheet.create({
     shadowRadius: 2,
   },
   vegBadge: {
-    borderColor: '#102A43',
+    borderColor: '#9B4948',
   },
   nonVegBadge: {
     borderColor: '#C62828',
@@ -1277,7 +1277,7 @@ const styles = StyleSheet.create({
     borderRadius: 3.5,
   },
   vegDot: {
-    backgroundColor: '#102A43',
+    backgroundColor: '#9B4948',
   },
   nonVegDot: {
     backgroundColor: '#C62828',
@@ -1346,7 +1346,7 @@ const styles = StyleSheet.create({
     overflow: 'hidden',
     marginBottom: theme.spacing.md,
     borderWidth: 1,
-    borderColor: 'rgba(16, 42, 67,0.22)',
+    borderColor: 'rgba(155, 73, 72,0.22)',
     ...theme.shadows.small,
     elevation: 2,
     shadowColor: '#000',
@@ -1438,7 +1438,7 @@ const styles = StyleSheet.create({
     elevation: 3,
   },
   dealStatus_success: {
-    backgroundColor: '#102A43',
+    backgroundColor: '#9B4948',
   },
   dealStatus_warning: {
     backgroundColor: '#D97706',
@@ -1473,7 +1473,7 @@ const styles = StyleSheet.create({
     flex: 1,
   },
   posDealIncludedSummary: {
-    backgroundColor: 'rgba(16, 42, 67,0.06)',
+    backgroundColor: 'rgba(155, 73, 72,0.06)',
     borderLeftWidth: 3,
     borderLeftColor: theme.colors.primaryDark,
     borderRadius: 4,

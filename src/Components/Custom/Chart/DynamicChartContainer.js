@@ -15,8 +15,8 @@ const DynamicChartContainer = ({
   // Chart props
   height = 180,
   width = 300,
-  color = '#102A43',
-  startFillColor = '#102A43',
+  color = '#9B4948',
+  startFillColor = '#9B4948',
   endFillColor = '#F7F5EF',
   startOpacity = 0.9,
   endOpacity = 0.2,
@@ -36,13 +36,13 @@ const DynamicChartContainer = ({
   xAxisColor = 'transparent',
   gradientColor = '#4ECDC4',
   rulesColor = '#F7F5EF',
-  yAxisTextStyle = { color: '#102A43', fontSize: 10, fontWeight: 'bold' },
-  xAxisLabelTextStyle = { color: '#102A43', fontSize: 10, fontWeight: 'bold' },
+  yAxisTextStyle = { color: '#9B4948', fontSize: 10, fontWeight: 'bold' },
+  xAxisLabelTextStyle = { color: '#9B4948', fontSize: 10, fontWeight: 'bold' },
   textFontSize = 10,
-  textColor = '#102A43',
+  textColor = '#9B4948',
   hideDataPoints = true,
   showDataPointLabel = false,
-  dataPointsColor = '#102A43',
+  dataPointsColor = '#9B4948',
   dataPointsRadius = 7,
   dataPointsWidth = 4,
   rotateLabel = false,
@@ -55,8 +55,8 @@ const DynamicChartContainer = ({
   yAxisLabelPrefix = '',
   formatYLabel = (value) => Math.round(value).toString(),
   showValuesAsTopLabel = true,
-  topLabelTextStyle = { color: '#102A43', fontSize: 10 },
-  dataPointLabelTextStyle = { color: '#102A43', fontSize: 9 },
+  topLabelTextStyle = { color: '#9B4948', fontSize: 10 },
+  dataPointLabelTextStyle = { color: '#9B4948', fontSize: 9 },
   dataPointLabelWidth = 30,
   dataPointLabelShiftY = -20,
   dataPointLabelShiftX = 0,
@@ -115,7 +115,7 @@ const DynamicChartContainer = ({
               <Icon
                 name={isDropdownOpen ? "keyboard-arrow-up" : "keyboard-arrow-down"}
                 size={20}
-                color="#102A43"
+                color="#9B4948"
               />
             )}
             onFocus={() => setIsDropdownOpen(true)}
@@ -198,7 +198,7 @@ const styles = StyleSheet.create({
   chartTitle: {
     fontSize: 18,
     fontWeight: 'bold',
-    color: '#102A43',
+    color: '#9B4948',
     textAlign: 'left',
   },
   chartHeader: {
@@ -241,13 +241,13 @@ const styles = StyleSheet.create({
   },
   selectedTextStyle: {
     fontSize: 14,
-    color: '#102A43',
+    color: '#9B4948',
     fontWeight: '500',
   },
   iconStyle: {
     width: 20,
     height: 20,
-    tintColor: '#102A43',
+    tintColor: '#9B4948',
   },
   dropdownListContainer: {
     backgroundColor: 'white',
@@ -261,7 +261,7 @@ const styles = StyleSheet.create({
   },
   itemTextStyle: {
     fontSize: 14,
-    color: '#102A43',
+    color: '#9B4948',
     paddingVertical: 8,
   },
   itemContainerStyle: {
@@ -275,7 +275,7 @@ const styles = StyleSheet.create({
   },
   renderItemText: {
     fontSize: 14,
-    color: '#102A43',
+    color: '#9B4948',
     fontWeight: '500',
   },
 });

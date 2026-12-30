@@ -113,8 +113,8 @@ const getTimerTheme = (seconds, kotStatus = "") => {
       return {
         bg: "#F7F5EF",
         border: "#DFC48C",
-        text: "#0B1E30",
-        icon: "#1D4268",
+        text: "#743332",
+        icon: "#B55F5E",
       };
   }
 };
@@ -249,7 +249,7 @@ const Kitchen_HeadChef = () => {
     switch (itemType) {
       case 'Veg': return '#4CAF50';
       case 'Non-Veg': return '#F44336';
-      default: return '#102A43';
+      default: return '#9B4948';
     }
   };
 
@@ -815,14 +815,14 @@ const Kitchen_HeadChef = () => {
         <View>
           <View style={styles.infoRow}>
             <View style={styles.infoItem}>
-              <MaterialIcons name="receipt" size={18} color="#102A43" style={styles.iconStyle} />
+              <MaterialIcons name="receipt" size={18} color="#9B4948" style={styles.iconStyle} />
               <View style={styles.infoContent}>
                 <Text style={styles.infoValue}>#{kot.orderNo}</Text>
               </View>
             </View>
             {kot.employeeName && (
               <View style={styles.infoItem}>
-                <MaterialIcons name="person" size={18} color="#102A43" style={styles.iconStyle} />
+                <MaterialIcons name="person" size={18} color="#9B4948" style={styles.iconStyle} />
                 <View style={styles.infoContent}>
                   <Text style={styles.infoValue}>{kot.employeeName}</Text>
                 </View>
@@ -833,7 +833,7 @@ const Kitchen_HeadChef = () => {
           {hasKotTableDetails(kot) && (
             <View style={styles.infoRow}>
               <View style={styles.infoItem}>
-                <MaterialIcons name="table-bar" size={18} color="#102A43" style={styles.iconStyle} />
+                <MaterialIcons name="table-bar" size={18} color="#9B4948" style={styles.iconStyle} />
                 <View style={styles.infoContent}>
                   {kot.areaTableList && kot.areaTableList.length > 0 ? (
                     kot.areaTableList
@@ -861,7 +861,7 @@ const Kitchen_HeadChef = () => {
 
         <View style={styles.itemsContainer}>
           <View style={styles.itemsHeaderContainer}>
-            <MaterialIcons name="restaurant-menu" size={20} color="#102A43" />
+            <MaterialIcons name="restaurant-menu" size={20} color="#9B4948" />
             <Text style={styles.itemsHeader}>{getTranslation("items")} ({uniqueItemCount})</Text>
           </View>
 
@@ -926,7 +926,7 @@ const Kitchen_HeadChef = () => {
                 {isDeal && bundleItems.length > 0 && (
                   <View style={styles.bundleIncludesSection}>
                     <View style={styles.bundleIncludesHeader}>
-                      <MaterialIcons name="restaurant" size={13} color="#0B1E30" />
+                      <MaterialIcons name="restaurant" size={13} color="#743332" />
                       <Text style={styles.bundleIncludesHeaderText}>
                         {(getTranslation("includeditems")).toUpperCase()}
                       </Text>
@@ -990,7 +990,7 @@ const Kitchen_HeadChef = () => {
 
                 {item.itemAssignedToEmployeeName && item.itemAssignedToEmployeeName !== 'Unassigned' && (
                   <View style={styles.assignmentInfo}>
-                    <MaterialIcons name="person" size={16} color="#102A43" style={styles.assignmentIcon} />
+                    <MaterialIcons name="person" size={16} color="#9B4948" style={styles.assignmentIcon} />
                     <Text style={styles.assignmentText}>
                       {getTranslation("Assignedto")}: {item.itemAssignedToEmployeeName}
                     </Text>
@@ -1039,7 +1039,7 @@ const Kitchen_HeadChef = () => {
           )}
 
           {kot.status === 'Running' && canSetToReadyToServe && (
-            <LinearGradient colors={['#102A43', '#1D4268']} style={styles.actionButton} >
+            <LinearGradient colors={['#9B4948', '#B55F5E']} style={styles.actionButton} >
               <TouchableOpacity style={styles.actionButtonInner} onPress={() => handleUpdateKOTStatus(kot.orderId, kot.kotNo, 'Ready to Serve')} >
                 <Text style={styles.buttonText}>{getTranslation("Ready to Serve")}</Text>
               </TouchableOpacity>
@@ -1857,7 +1857,7 @@ const styles = StyleSheet.create({
     marginTop: 8,
     backgroundColor: '#F7F5EF',
     borderWidth: 1,
-    borderColor: '#EEF3F8',
+    borderColor: '#F8EEEE',
     borderRadius: 8,
     padding: 8,
   },
@@ -1870,11 +1870,11 @@ const styles = StyleSheet.create({
   bundleIncludesHeaderText: {
     fontSize: 10.5,
     fontWeight: '700',
-    color: '#0B1E30',
+    color: '#743332',
     letterSpacing: 0.5,
   },
   bundleCountPill: {
-    backgroundColor: '#EEF3F8',
+    backgroundColor: '#F8EEEE',
     paddingHorizontal: 6,
     paddingVertical: 1,
     borderRadius: 10,
@@ -1883,7 +1883,7 @@ const styles = StyleSheet.create({
   bundleCountPillText: {
     fontSize: 10,
     fontWeight: '700',
-    color: '#102A43',
+    color: '#9B4948',
   },
   bundleItemsFlow: {
     flexDirection: 'column',
@@ -1901,7 +1901,7 @@ const styles = StyleSheet.create({
     borderRadius: 6,
   },
   bundlePillQty: {
-    backgroundColor: '#EEF3F8',
+    backgroundColor: '#F8EEEE',
     paddingHorizontal: 5,
     paddingVertical: 1,
     borderRadius: 4,
@@ -1912,7 +1912,7 @@ const styles = StyleSheet.create({
   bundlePillQtyText: {
     fontSize: 10.5,
     fontWeight: '700',
-    color: '#102A43',
+    color: '#9B4948',
   },
   bundlePillUnlimited: {
     backgroundColor: '#F3E8FF',
@@ -2023,7 +2023,7 @@ const styles = StyleSheet.create({
   },
   assignmentText: {
     fontSize: 13,
-    color: '#102A43',
+    color: '#9B4948',
     fontWeight: '600',
     flex: 1,
   },
@@ -2540,7 +2540,7 @@ const styles = StyleSheet.create({
     backgroundColor: '#FFFFFF',
   },
   dietBadgeVeg: {
-    borderColor: '#102A43',
+    borderColor: '#9B4948',
   },
   dietBadgeNonVeg: {
     borderColor: '#C62828',
@@ -2551,7 +2551,7 @@ const styles = StyleSheet.create({
     borderRadius: 3,
   },
   dietDotVeg: {
-    backgroundColor: '#102A43',
+    backgroundColor: '#9B4948',
   },
   dietDotNonVeg: {
     backgroundColor: '#C62828',
