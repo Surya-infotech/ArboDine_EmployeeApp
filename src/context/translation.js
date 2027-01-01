@@ -18,8 +18,10 @@ import et from '../Translations/Estonian';
 import ptBR from '../Translations/PortugueseBrazil';
 import tr from '../Translations/Turkish';
 import ro from '../Translations/Romanian';
+import af from '../Translations/Afrikaans';
+import zu from '../Translations/Zulu';
 
-const translations = { en, es, fr, de, nl, el, it, ru, pt, pl, ar, 'zh-CN': zhCN, 'zh-TW': zhTW, fa, et, 'pt-BR': ptBR, tr, ro };
+const translations = { en, es, fr, de, nl, el, it, ru, pt, pl, ar, 'zh-CN': zhCN, 'zh-TW': zhTW, fa, et, 'pt-BR': ptBR, tr, ro, af, zu };
 
 const lowerTranslations = Object.fromEntries(
     Object.entries(translations).map(([loc, dict]) => [

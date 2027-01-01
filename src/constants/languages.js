@@ -17,6 +17,8 @@ const LANGUAGES = [
     { code: 'pt-BR', name: 'Portuguese (Brazil)', flag: '🇧🇷' },
     { code: 'tr', name: 'Turkish', flag: '🇹🇷' },
     { code: 'ro', name: 'Romanian', flag: '🇷🇴' },
+    { code: 'af', name: 'Afrikaans', flag: '🇿🇦' },
+    { code: 'zu', name: 'Zulu', flag: '🇿🇦' },
 ];
 
 const getLanguageByCode = (code) => LANGUAGES.find((language) => language.code === code);
